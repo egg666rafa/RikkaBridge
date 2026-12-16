@@ -1,0 +1,20 @@
+ready, desktop seed verified
+model 读 followup False call 1 tools ['mcp__RikkaContext__read_context', 'mcp__RikkaContext__save_context']
+model 读 followup True call 1 tools ['mcp__RikkaContext__read_context', 'mcp__RikkaContext__save_context']
+receipt 读 desktop True phone False
+model 写 followup False call 1 tools ['mcp__RikkaContext__read_context', 'mcp__RikkaContext__save_context']
+probe 2 phone saves 0
+model 写 followup True call 1 tools ['mcp__RikkaContext__read_context', 'mcp__RikkaContext__save_context']
+receipt 写 desktop False phone True
+model 读 followup False call 2 tools ['mcp__RikkaContext__read_context', 'mcp__RikkaContext__save_context']
+model 读 followup True call 2 tools ['mcp__RikkaContext__read_context', 'mcp__RikkaContext__save_context']
+receipt 读 desktop True phone True
+probe 3 phone saves 1
+model 中断 followup False call 1 tools ['mcp__RikkaContext__read_context', 'mcp__RikkaContext__save_context']
+model 接续 followup False call 1 tools ['mcp__RikkaContext__read_context', 'mcp__RikkaContext__save_context']
+continuation includes partial True
+model 读 followup False call 3 tools ['mcp__RikkaContext__read_context', 'mcp__RikkaContext__save_context']
+model 读 followup True call 3 tools ['mcp__RikkaContext__read_context', 'mcp__RikkaContext__save_context']
+receipt 读 desktop True phone True
+probe 3 phone saves 1
+final 3 phone saves 1 model counts Counter({('读', False): 3, ('读', True): 3, ('写', False): 1, ('写', True): 1, ('中断', False): 1, ('接续', False): 1})
