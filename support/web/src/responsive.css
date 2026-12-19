@@ -1,0 +1,493 @@
+@media (min-width: 1550px) {
+  :root {
+    --nav: 220px;
+    --queue: 365px;
+    --edge: 34px;
+  }
+  .discussion.split {
+    grid-template-columns: minmax(0, 1fr) 300px;
+  }
+  .evidence {
+    padding: 26px;
+  }
+  .queue-item {
+    padding: 19px 22px;
+  }
+}
+@media (max-width: 1400px) {
+  :root {
+    --nav: 190px;
+    --queue: 318px;
+    --edge: 23px;
+  }
+  .discussion.split {
+    grid-template-columns: minmax(0, 1fr) 242px;
+  }
+  .evidence {
+    padding: 21px 17px;
+  }
+  .brand {
+    font-size: 17px;
+    gap: 8px;
+  }
+  .sidebar {
+    padding: 0 11px;
+  }
+  .sidebar .brand {
+    padding-left: 7px;
+  }
+  .sidebar nav button {
+    font-size: 13px;
+  }
+  .index-info {
+    padding-inline: 8px;
+    font-size: 11px;
+  }
+  .queue-item {
+    padding: 15px 18px;
+  }
+  .queue-tabs {
+    gap: 7px;
+  }
+  .queue-head {
+    padding-inline: 16px;
+  }
+  .topbar {
+    padding: 0 22px;
+  }
+}
+@media (max-width: 1260px) {
+  :root {
+    --queue: 330px;
+  }
+  .discussion.split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .evidence,
+  .evidence-switch {
+    display: none;
+  }
+  .inline-evidence {
+    display: block;
+  }
+  .inline-evidence section:first-child {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    flex-wrap: wrap;
+  }
+  .inline-evidence section:first-child p {
+    margin-top: 0;
+  }
+  .inline-evidence .issue-link {
+    display: block;
+  }
+  .inline-evidence .issue-link > span:first-child {
+    margin-bottom: 5px;
+  }
+  .action-bar .link-label {
+    display: none;
+  }
+}
+@media (max-width: 1110px) {
+  :root {
+    --queue: 305px;
+    --edge: 22px;
+  }
+  .app {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .sidebar {
+    display: none;
+  }
+  .drawer-open .sidebar {
+    display: flex;
+    width: 230px;
+    max-width: 85vw;
+    position: fixed;
+    inset: 0 auto 0 0;
+    z-index: 21;
+  }
+  .drawer-open .veil {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: #0d222262;
+    border: none;
+    border-radius: 0;
+    z-index: 20;
+  }
+  .menu {
+    display: inline-flex;
+  }
+  .breadcrumbs {
+    display: none;
+  }
+  .topbar {
+    height: 58px;
+    padding: 0 19px;
+  }
+  .section-page {
+    padding: 28px 3.5% 50px;
+  }
+}
+@media (max-width: 900px) {
+  :root {
+    --queue: 282px;
+    --edge: 18px;
+  }
+  .queue-tabs button {
+    font-size: 12px;
+    gap: 5px;
+  }
+  .queue-head {
+    padding-inline: 14px;
+  }
+  .queue-item {
+    padding-inline: 15px;
+  }
+  .queue-item .meta {
+    gap: 6px;
+  }
+  .ticket-head .info {
+    gap: 7px;
+  }
+  .subtabs {
+    gap: 14px;
+  }
+  .subtabs button {
+    font-size: 12px;
+  }
+  .action-bar {
+    gap: 6px;
+  }
+  .action-bar button {
+    padding-inline: 9px;
+  }
+  .action-bar .note-btn span {
+    display: none;
+  }
+  .suggestion {
+    padding: 14px 15px 0;
+  }
+  .engine {
+    display: none;
+  }
+  .record {
+    padding: 20px;
+  }
+  .browse {
+    gap: 14px;
+  }
+  .section-page .page-head {
+    flex-wrap: wrap;
+    gap: 13px;
+  }
+}
+@media (max-width: 760px) {
+  :root {
+    --edge: 17px;
+  }
+  .app {
+    height: 100dvh;
+  }
+  .app .mobile-only {
+    display: inline-flex;
+  }
+  .topbar {
+    height: 56px;
+    padding: 0 13px;
+    gap: 8px;
+  }
+  .topbar b {
+    font-size: 14px;
+  }
+  .topbar .primary {
+    padding: 7px 10px;
+    font-size: 12px;
+    gap: 4px;
+  }
+  .topbar .portal-link {
+    margin-right: 3px;
+  }
+  .topbar .portal-link span,
+  .topbar .portal-link svg:last-child {
+    display: none;
+  }
+  .topbar .mode {
+    font-size: 10px;
+    padding: 2px 5px;
+  }
+  .inbox {
+    display: flex;
+  }
+  .inbox > .queue {
+    display: flex;
+    width: 100%;
+    border: none;
+  }
+  .inbox > :not(.queue) {
+    display: none;
+  }
+  .inbox.mobile-open > .queue {
+    display: none;
+  }
+  .inbox.mobile-open > :not(.queue) {
+    display: flex;
+    width: 100%;
+  }
+  .queue-tabs {
+    gap: 18px;
+    justify-content: space-around;
+    margin-bottom: 11px;
+  }
+  .queue-tabs button {
+    font-size: 14px;
+  }
+  .queue-item.chosen {
+    background: white !important;
+  }
+  .queue-item.chosen:before {
+    display: none;
+  }
+  .queue-item {
+    padding: 16px 18px;
+  }
+  .queue-item strong {
+    font-size: 15px;
+  }
+  .queue-item time {
+    font-size: 12px;
+  }
+  .ticket-head {
+    padding: 12px var(--edge) 3px;
+  }
+  .ticket-head .meta {
+    gap: 8px;
+  }
+  .ticket-head .icon {
+    margin-left: -5px;
+  }
+  .ticket-head h1 {
+    font-size: 19px;
+    line-height: 1.5;
+    margin: 8px 0;
+  }
+  .ticket-head .info {
+    font-size: 11px;
+    gap: 5px;
+  }
+  .subtabs {
+    gap: 18px;
+  }
+  .subtabs button {
+    height: 44px;
+    gap: 5px;
+  }
+  .subtabs button svg {
+    display: none;
+  }
+  .thread {
+    padding: 18px var(--edge) 30px;
+    scrollbar-gutter: auto;
+  }
+  .customer-message {
+    margin-bottom: 16px;
+  }
+  .suggestion {
+    border-radius: 12px;
+    padding: 14px 14px 0;
+  }
+  .suggestion h3 {
+    font-size: 16px;
+    margin-top: 15px;
+  }
+  .suggestion header {
+    gap: 7px;
+  }
+  .suggestion header .text-btn {
+    font-size: 11.5px;
+  }
+  .action-bar {
+    gap: 6px;
+    padding: 11px 12px max(11px, env(safe-area-inset-bottom));
+  }
+  .action-bar button,
+  .action-bar .button {
+    font-size: 12px;
+    min-height: 35px;
+    padding: 6px 9px;
+    gap: 3px;
+  }
+  .action-bar .primary svg {
+    display: none;
+  }
+  .action-bar .plain {
+    padding-inline: 5px;
+  }
+  .action-bar .note-btn span {
+    display: none;
+  }
+  .section-page {
+    padding: 20px 16px 48px;
+  }
+  .section-page .page-head {
+    margin-bottom: 18px;
+    display: block;
+  }
+  .page-head h1 {
+    font-size: 21px;
+  }
+  .page-head .search-box {
+    max-width: none;
+    margin-top: 14px;
+  }
+  .browse {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+  }
+  .picker {
+    display: flex;
+    overflow-x: auto;
+  }
+  .picker button.picker-item {
+    flex: none;
+    width: 75%;
+    padding: 14px;
+    gap: 7px;
+    white-space: normal;
+    border-right: 1px solid var(--line);
+    border-bottom: none;
+  }
+  .picker button.picker-item:only-child {
+    width: 100%;
+  }
+  .record {
+    padding: 17px;
+  }
+  .record h2 {
+    font-size: 18px;
+  }
+  .record .meta {
+    flex-wrap: wrap;
+  }
+  .case-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .case-search {
+    padding: 15px;
+  }
+  .case-search form {
+    gap: 8px;
+  }
+  .case-search .primary {
+    min-width: auto;
+  }
+  .case-search .search-box {
+    min-width: 0;
+  }
+  .case-search .search-box input {
+    font-size: 12px;
+  }
+  .case-search .chip {
+    text-align: left;
+  }
+  .counters {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .counters .paper {
+    padding: 15px 17px;
+  }
+  .metrics-block {
+    padding: 17px 15px;
+  }
+  .bar {
+    grid-template-columns: 69px 1fr 51px 44px;
+    gap: 6px;
+    font-size: 12px;
+  }
+  .experiment {
+    padding: 14px;
+  }
+  .failure {
+    gap: 9px;
+  }
+  .form-pair {
+    flex-wrap: wrap;
+  }
+  .form-pair > * {
+    flex-basis: 132px;
+  }
+  .edit-form .form-body {
+    padding: 18px;
+  }
+  .portal-top {
+    gap: 12px;
+  }
+  .portal main {
+    padding: 24px 14px;
+  }
+  .portal .edit-form .form-body,
+  .portal-ticket {
+    padding: 17px;
+  }
+  .portal-ticket .edit-form .form-body {
+    padding: 18px 0;
+  }
+  .portal .notice {
+    flex-wrap: wrap;
+  }
+  .brand {
+    font-size: 16px;
+  }
+}
+@media (max-width: 395px) {
+  .topbar .refresh {
+    display: none;
+  }
+  .action-bar {
+    padding-inline: 8px;
+    gap: 4px;
+  }
+  .action-bar button {
+    padding-inline: 6px;
+  }
+  .action-bar .plain {
+    padding-inline: 4px;
+  }
+  .action-bar .push {
+    display: none;
+  }
+  .action-bar {
+    justify-content: space-between;
+  }
+  .subtabs {
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .ticket-head .meta {
+    gap: 6px;
+  }
+  .ticket-head .info .push {
+    display: none;
+  }
+  .suggestion header .text-btn {
+    font-size: 11px;
+  }
+  .trace {
+    gap: 5px;
+    font-size: 11px;
+  }
+  .mode {
+    font-size: 10px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

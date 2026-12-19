@@ -1,0 +1,9 @@
+/.local/
+/.venv/
+/.env*
+/web/node_modules/
+/web/dist/
+*.tsbuildinfo
+.pytest_cache/
+.ruff_cache/
+.coverage

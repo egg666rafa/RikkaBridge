@@ -1,0 +1,19 @@
+name: rikka-support
+services:
+  db:
+    image: pgvector/pgvector:pg17@sha256:5b07d56d9dff59b4dcfa6bb385f1870c9c4a2f30389bab4444e8d361e0739061
+    environment:
+      POSTGRES_DB: support
+      POSTGRES_USER: desk
+      POSTGRES_PASSWORD: ${DESK_PASSWORD:?set DESK_PASSWORD}
+    ports:
+      - "127.0.0.1:${DESK_PORT:-55439}:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U desk -d support"]
+      interval: 2s
+      retries: 20
+      timeout: 3s
+    volumes:
+      - data:/var/lib/postgresql/data
+volumes:
+  data:

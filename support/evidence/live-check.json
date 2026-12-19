@@ -1,0 +1,120 @@
+{
+ "at": "2026-12-18T17:26:20.248615+00:00",
+ "scenario": "multiple",
+ "source": "synthetic",
+ "input_sha": "d4270621db06b3c1247d6e41461590367cf456b99bfc9f0296e850768b5f198a",
+ "prompt_sha": "1f41941a8fa5d34414830d0f6bb872a2f0249d4a02a556d53f9aa6567e730678",
+ "expected": "ask",
+ "expected_area": "模型接口",
+ "action": "ask",
+ "area": "对话",
+ "run": {
+  "id": 1,
+  "engine": "deepseek",
+  "status": "succeeded",
+  "revision": 1,
+  "created_at": "2026-12-18T17:26:14.411212+00:00",
+  "finished_at": "2026-12-18T17:26:20.099609+00:00",
+  "duration_ms": 5025,
+  "fault": null,
+  "details": {
+   "trace": [
+    {
+     "ms": 183,
+     "ids": [],
+     "tool": "inspect_case",
+     "scope": null,
+     "detail": "快速标题生成 / 检查更新"
+    },
+    {
+     "ms": 97,
+     "ids": [
+      606,
+      923,
+      939,
+      1975,
+      887
+     ],
+     "tool": "search_history",
+     "scope": null,
+     "detail": "5 条"
+    },
+    {
+     "ms": 49,
+     "ids": [
+      1755,
+      168,
+      1769,
+      893,
+      1190
+     ],
+     "tool": "search_history",
+     "scope": null,
+     "detail": "5 条"
+    },
+    {
+     "ms": 4,
+     "ids": [],
+     "tool": "lookup_guides",
+     "scope": "对话",
+     "detail": "0 条"
+    },
+    {
+     "ms": 3,
+     "ids": [],
+     "tool": "lookup_guides",
+     "scope": "更新",
+     "detail": "0 条"
+    },
+    {
+     "ms": 3,
+     "ids": [],
+     "tool": "find_defects",
+     "scope": "对话",
+     "detail": "0 条"
+    },
+    {
+     "ms": 2,
+     "ids": [],
+     "tool": "find_defects",
+     "scope": "更新",
+     "detail": "0 条"
+    }
+   ],
+   "usage": [
+    {
+     "at": "2026-12-18T17:26:16+00:00",
+     "ms": 492,
+     "hit": 896,
+     "input": 1087,
+     "model": "deepseek-flash",
+     "finish": "tool_calls",
+     "output": 23
+    },
+    {
+     "at": "2026-12-18T17:26:17+00:00",
+     "ms": 1066,
+     "hit": 1024,
+     "input": 1208,
+     "model": "deepseek-flash",
+     "finish": "tool_calls",
+     "output": 215
+    },
+    {
+     "at": "2026-12-18T17:26:20+00:00",
+     "ms": 2344,
+     "hit": 1408,
+     "input": 1873,
+     "model": "deepseek-flash",
+     "finish": "tool_calls",
+     "output": 556
+    }
+   ],
+   "peak_cny": 0.008165
+  }
+ },
+ "same_request_submissions": 2,
+ "executions": 1,
+ "state": "new",
+ "history": 1
+}

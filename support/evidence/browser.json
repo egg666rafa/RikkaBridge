@@ -1,0 +1,52 @@
+{
+  "at": "2026-12-18T18:25:28.308Z",
+  "chrome": "159.0.8154.59",
+  "passed": [
+    "Public issue #730 and tool receipts",
+    "Responsive layout and visible actions at 5 widths",
+    "Lost response after committed submission and retry return the same ticket and receipt",
+    "Submit, internal note, clarification, rediagnosis and escalation",
+    "Two linked reports, one fix, independent confirm and reject",
+    "Review, publish, dispute, restore, invalidate after reopening",
+    "Cross-session updates and stale draft warning",
+    "Case library, failure drilldown and clean browser console",
+    "Staff classification, queue filters and traceable model advice preserve the handling draft",
+    "Separate staff sessions, title-only review, engineering, independent publication and demo isolation"
+  ],
+  "title_review": {
+    "source": "synthetic",
+    "provider": "official",
+    "title": "历史对话中工具列表没刷新",
+    "sent_fields": [
+      "normalized_masked_title"
+    ],
+    "details": {
+      "trace": [],
+      "usage": [
+        {
+          "at": "2026-12-18T18:25:25+00:00",
+          "ms": 1576,
+          "hit": 0,
+          "input": 105,
+          "model": "deepseek-flash",
+          "finish": "stop",
+          "output": 65
+        }
+      ],
+      "review": {
+        "label": "bug",
+        "engine": "deepseek",
+        "run_id": 13
+      },
+      "peak_cny": 0.00073
+    },
+    "simulated_operator": {
+      "category": "bug",
+      "previous": null,
+      "review_id": 13,
+      "local_label": "enhancement",
+      "model_label": "bug",
+      "diagnosis_id": 12
+    }
+  }
+}

@@ -1,0 +1,1226 @@
+{
+ "source": "synthetic-local-load",
+ "at": "2026-12-18T18:00:51.667671+00:00",
+ "cases_sha": "8405c7c49a26ae6e17c713ef20dcc89aa5cca32e4d0e4bcca99c3fb7fc28acdb",
+ "clients": 8,
+ "workers": 1,
+ "notes": "ASGI in-process, warmed BGE, PostgreSQL. Two identical requests per logical ticket. Nearest-rank percentiles.",
+ "summary": {
+  "rebuild": {
+   "n": 64,
+   "attempts": 64,
+   "ok": 64,
+   "work_ms": {
+    "50": 85,
+    "95": 144
+   },
+   "queue_ms": {
+    "50": 2148,
+    "95": 3666
+   },
+   "total_ms": {
+    "50": 2286,
+    "95": 3791
+   }
+  },
+  "cached": {
+   "n": 64,
+   "attempts": 64,
+   "ok": 64,
+   "work_ms": {
+    "50": 42,
+    "95": 75
+   },
+   "queue_ms": {
+    "50": 1398,
+    "95": 2139
+   },
+   "total_ms": {
+    "50": 1442,
+    "95": 2184
+   }
+  }
+ },
+ "rounds": [
+  {
+   "mode": "rebuild",
+   "titles": 1889,
+   "posts": 64,
+   "rows": [
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 118,
+     "queue_ms": 763,
+     "total_ms": 890,
+     "case": 0,
+     "result": "21a3eda1a6d0a4477e380438f6948da86614239e41b48051adaac09368a963d4"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 82,
+     "queue_ms": 662,
+     "total_ms": 752,
+     "case": 1,
+     "result": "b1377104584bd31581cd16745e5561689a356247d5cac34f0da16fc8ea8e41ab"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 86,
+     "queue_ms": 884,
+     "total_ms": 977,
+     "case": 2,
+     "result": "c12878de3576cc2abc7e4c75536479e16d4789217b4d38ad8b71fb20422e4301"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 123,
+     "queue_ms": 981,
+     "total_ms": 1110,
+     "case": 3,
+     "result": "65c0d293c498ad610d379baebdc14c2f480060f735e6e79e419b6eaff41288d6"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 113,
+     "queue_ms": 1108,
+     "total_ms": 1227,
+     "case": 4,
+     "result": "c6fecd2e4c98ff996bc622822643689f93121de7e7a762a215b82834017ecf15"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 85,
+     "queue_ms": 1228,
+     "total_ms": 1321,
+     "case": 5,
+     "result": "dcb9a392000207ece680097f7428c6f132922143d2f1a5e8e83e4bf5af831cdb"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 120,
+     "queue_ms": 1314,
+     "total_ms": 1441,
+     "case": 6,
+     "result": "02e9ba7d1c5d91ce5b359be17fd786e72843f143ff886b9678a97e01356ab4fa"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 76,
+     "queue_ms": 1443,
+     "total_ms": 1524,
+     "case": 7,
+     "result": "957d3f77b8155fee54124de39fdb75d79304b6d5d39f4dc7955959c6db0550d8"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 78,
+     "queue_ms": 1520,
+     "total_ms": 1604,
+     "case": 8,
+     "result": "8a8ed4b484c782208573a6edbe00df31a55f9c6d12737020dd6aa0bf92be3638"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 123,
+     "queue_ms": 1601,
+     "total_ms": 1730,
+     "case": 9,
+     "result": "0ecaaa8af9c58c85e1b664abf77489ddc224c5c10aa8a08161cec15c08be24d7"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 71,
+     "queue_ms": 1811,
+     "total_ms": 1887,
+     "case": 10,
+     "result": "5b163e18c9c1fb6d32a92db5a42434e48ee18be7ea320ef0636a77d18e329807"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 80,
+     "queue_ms": 1713,
+     "total_ms": 1799,
+     "case": 11,
+     "result": "44ceeabf1afc6f1f6d57d06d1e1f2125486b69635865e279ec07a6c3b1bc1acf"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 114,
+     "queue_ms": 1876,
+     "total_ms": 1997,
+     "case": 12,
+     "result": "55f5111f83f0437716f56d755507745bf26b3b894b50a81a759a961a444738b2"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 75,
+     "queue_ms": 1966,
+     "total_ms": 2047,
+     "case": 13,
+     "result": "10663021ad16c295bea6bd5dd2ad8cf1b16f89f6a9cb18e7eb99825ba38208e4"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 85,
+     "queue_ms": 2300,
+     "total_ms": 2392,
+     "case": 14,
+     "result": "9297d9bbb33550ce7918a545aa4bd8db3e5b4843c9a23019a7865d06fafc2980"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 73,
+     "queue_ms": 2045,
+     "total_ms": 2124,
+     "case": 15,
+     "result": "7ab57676ccd7c1c9cecfe17648716a5fe0be65eb56309278ff9d956858843bb2"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 133,
+     "queue_ms": 2148,
+     "total_ms": 2286,
+     "case": 16,
+     "result": "21a3eda1a6d0a4477e380438f6948da86614239e41b48051adaac09368a963d4"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 74,
+     "queue_ms": 2364,
+     "total_ms": 2445,
+     "case": 17,
+     "result": "b1377104584bd31581cd16745e5561689a356247d5cac34f0da16fc8ea8e41ab"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 119,
+     "queue_ms": 2439,
+     "total_ms": 2564,
+     "case": 18,
+     "result": "c12878de3576cc2abc7e4c75536479e16d4789217b4d38ad8b71fb20422e4301"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 86,
+     "queue_ms": 2565,
+     "total_ms": 2657,
+     "case": 19,
+     "result": "65c0d293c498ad610d379baebdc14c2f480060f735e6e79e419b6eaff41288d6"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 88,
+     "queue_ms": 2659,
+     "total_ms": 2755,
+     "case": 20,
+     "result": "c6fecd2e4c98ff996bc622822643689f93121de7e7a762a215b82834017ecf15"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 162,
+     "queue_ms": 2759,
+     "total_ms": 2929,
+     "case": 21,
+     "result": "dcb9a392000207ece680097f7428c6f132922143d2f1a5e8e83e4bf5af831cdb"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 98,
+     "queue_ms": 2917,
+     "total_ms": 3024,
+     "case": 22,
+     "result": "02e9ba7d1c5d91ce5b359be17fd786e72843f143ff886b9678a97e01356ab4fa"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 146,
+     "queue_ms": 3024,
+     "total_ms": 3180,
+     "case": 23,
+     "result": "957d3f77b8155fee54124de39fdb75d79304b6d5d39f4dc7955959c6db0550d8"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 93,
+     "queue_ms": 3192,
+     "total_ms": 3292,
+     "case": 24,
+     "result": "8a8ed4b484c782208573a6edbe00df31a55f9c6d12737020dd6aa0bf92be3638"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 83,
+     "queue_ms": 3294,
+     "total_ms": 3385,
+     "case": 25,
+     "result": "0ecaaa8af9c58c85e1b664abf77489ddc224c5c10aa8a08161cec15c08be24d7"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 115,
+     "queue_ms": 3382,
+     "total_ms": 3504,
+     "case": 26,
+     "result": "5b163e18c9c1fb6d32a92db5a42434e48ee18be7ea320ef0636a77d18e329807"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 81,
+     "queue_ms": 3502,
+     "total_ms": 3589,
+     "case": 27,
+     "result": "44ceeabf1afc6f1f6d57d06d1e1f2125486b69635865e279ec07a6c3b1bc1acf"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 68,
+     "queue_ms": 3590,
+     "total_ms": 3663,
+     "case": 28,
+     "result": "55f5111f83f0437716f56d755507745bf26b3b894b50a81a759a961a444738b2"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 120,
+     "queue_ms": 3666,
+     "total_ms": 3791,
+     "case": 29,
+     "result": "10663021ad16c295bea6bd5dd2ad8cf1b16f89f6a9cb18e7eb99825ba38208e4"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 112,
+     "queue_ms": 3784,
+     "total_ms": 3902,
+     "case": 30,
+     "result": "9297d9bbb33550ce7918a545aa4bd8db3e5b4843c9a23019a7865d06fafc2980"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 72,
+     "queue_ms": 3896,
+     "total_ms": 3975,
+     "case": 31,
+     "result": "7ab57676ccd7c1c9cecfe17648716a5fe0be65eb56309278ff9d956858843bb2"
+    }
+   ]
+  },
+  {
+   "mode": "cached",
+   "titles": 1889,
+   "posts": 64,
+   "rows": [
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 75,
+     "queue_ms": 648,
+     "total_ms": 729,
+     "case": 0,
+     "result": "21a3eda1a6d0a4477e380438f6948da86614239e41b48051adaac09368a963d4"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 49,
+     "queue_ms": 726,
+     "total_ms": 783,
+     "case": 1,
+     "result": "b1377104584bd31581cd16745e5561689a356247d5cac34f0da16fc8ea8e41ab"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 46,
+     "queue_ms": 787,
+     "total_ms": 839,
+     "case": 2,
+     "result": "c12878de3576cc2abc7e4c75536479e16d4789217b4d38ad8b71fb20422e4301"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 42,
+     "queue_ms": 844,
+     "total_ms": 892,
+     "case": 3,
+     "result": "65c0d293c498ad610d379baebdc14c2f480060f735e6e79e419b6eaff41288d6"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 39,
+     "queue_ms": 880,
+     "total_ms": 925,
+     "case": 4,
+     "result": "c6fecd2e4c98ff996bc622822643689f93121de7e7a762a215b82834017ecf15"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 41,
+     "queue_ms": 919,
+     "total_ms": 966,
+     "case": 5,
+     "result": "dcb9a392000207ece680097f7428c6f132922143d2f1a5e8e83e4bf5af831cdb"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 39,
+     "queue_ms": 924,
+     "total_ms": 968,
+     "case": 6,
+     "result": "02e9ba7d1c5d91ce5b359be17fd786e72843f143ff886b9678a97e01356ab4fa"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 42,
+     "queue_ms": 970,
+     "total_ms": 1018,
+     "case": 7,
+     "result": "957d3f77b8155fee54124de39fdb75d79304b6d5d39f4dc7955959c6db0550d8"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 47,
+     "queue_ms": 1002,
+     "total_ms": 1056,
+     "case": 8,
+     "result": "8a8ed4b484c782208573a6edbe00df31a55f9c6d12737020dd6aa0bf92be3638"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 41,
+     "queue_ms": 1057,
+     "total_ms": 1104,
+     "case": 9,
+     "result": "0ecaaa8af9c58c85e1b664abf77489ddc224c5c10aa8a08161cec15c08be24d7"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 41,
+     "queue_ms": 1102,
+     "total_ms": 1150,
+     "case": 10,
+     "result": "5b163e18c9c1fb6d32a92db5a42434e48ee18be7ea320ef0636a77d18e329807"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 40,
+     "queue_ms": 1158,
+     "total_ms": 1203,
+     "case": 11,
+     "result": "44ceeabf1afc6f1f6d57d06d1e1f2125486b69635865e279ec07a6c3b1bc1acf"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 37,
+     "queue_ms": 1204,
+     "total_ms": 1247,
+     "case": 12,
+     "result": "55f5111f83f0437716f56d755507745bf26b3b894b50a81a759a961a444738b2"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 62,
+     "queue_ms": 1245,
+     "total_ms": 1314,
+     "case": 13,
+     "result": "10663021ad16c295bea6bd5dd2ad8cf1b16f89f6a9cb18e7eb99825ba38208e4"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 45,
+     "queue_ms": 1307,
+     "total_ms": 1357,
+     "case": 14,
+     "result": "9297d9bbb33550ce7918a545aa4bd8db3e5b4843c9a23019a7865d06fafc2980"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 39,
+     "queue_ms": 1363,
+     "total_ms": 1409,
+     "case": 15,
+     "result": "7ab57676ccd7c1c9cecfe17648716a5fe0be65eb56309278ff9d956858843bb2"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 42,
+     "queue_ms": 1412,
+     "total_ms": 1462,
+     "case": 16,
+     "result": "21a3eda1a6d0a4477e380438f6948da86614239e41b48051adaac09368a963d4"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 46,
+     "queue_ms": 1463,
+     "total_ms": 1514,
+     "case": 17,
+     "result": "b1377104584bd31581cd16745e5561689a356247d5cac34f0da16fc8ea8e41ab"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 41,
+     "queue_ms": 1504,
+     "total_ms": 1552,
+     "case": 18,
+     "result": "c12878de3576cc2abc7e4c75536479e16d4789217b4d38ad8b71fb20422e4301"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 78,
+     "queue_ms": 1539,
+     "total_ms": 1622,
+     "case": 19,
+     "result": "65c0d293c498ad610d379baebdc14c2f480060f735e6e79e419b6eaff41288d6"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 51,
+     "queue_ms": 1634,
+     "total_ms": 1693,
+     "case": 20,
+     "result": "c6fecd2e4c98ff996bc622822643689f93121de7e7a762a215b82834017ecf15"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 51,
+     "queue_ms": 1698,
+     "total_ms": 1759,
+     "case": 21,
+     "result": "dcb9a392000207ece680097f7428c6f132922143d2f1a5e8e83e4bf5af831cdb"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 43,
+     "queue_ms": 1758,
+     "total_ms": 1809,
+     "case": 22,
+     "result": "02e9ba7d1c5d91ce5b359be17fd786e72843f143ff886b9678a97e01356ab4fa"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 44,
+     "queue_ms": 1812,
+     "total_ms": 1866,
+     "case": 23,
+     "result": "957d3f77b8155fee54124de39fdb75d79304b6d5d39f4dc7955959c6db0550d8"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 37,
+     "queue_ms": 1866,
+     "total_ms": 1907,
+     "case": 24,
+     "result": "8a8ed4b484c782208573a6edbe00df31a55f9c6d12737020dd6aa0bf92be3638"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 44,
+     "queue_ms": 1907,
+     "total_ms": 1956,
+     "case": 25,
+     "result": "0ecaaa8af9c58c85e1b664abf77489ddc224c5c10aa8a08161cec15c08be24d7"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 46,
+     "queue_ms": 1955,
+     "total_ms": 2007,
+     "case": 26,
+     "result": "5b163e18c9c1fb6d32a92db5a42434e48ee18be7ea320ef0636a77d18e329807"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 41,
+     "queue_ms": 2014,
+     "total_ms": 2061,
+     "case": 27,
+     "result": "44ceeabf1afc6f1f6d57d06d1e1f2125486b69635865e279ec07a6c3b1bc1acf"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 37,
+     "queue_ms": 2057,
+     "total_ms": 2099,
+     "case": 28,
+     "result": "55f5111f83f0437716f56d755507745bf26b3b894b50a81a759a961a444738b2"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 46,
+     "queue_ms": 2099,
+     "total_ms": 2152,
+     "case": 29,
+     "result": "10663021ad16c295bea6bd5dd2ad8cf1b16f89f6a9cb18e7eb99825ba38208e4"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 40,
+     "queue_ms": 2151,
+     "total_ms": 2196,
+     "case": 30,
+     "result": "9297d9bbb33550ce7918a545aa4bd8db3e5b4843c9a23019a7865d06fafc2980"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 39,
+     "queue_ms": 2196,
+     "total_ms": 2241,
+     "case": 31,
+     "result": "7ab57676ccd7c1c9cecfe17648716a5fe0be65eb56309278ff9d956858843bb2"
+    }
+   ]
+  },
+  {
+   "mode": "cached",
+   "titles": 1889,
+   "posts": 64,
+   "rows": [
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 44,
+     "queue_ms": 646,
+     "total_ms": 697,
+     "case": 0,
+     "result": "21a3eda1a6d0a4477e380438f6948da86614239e41b48051adaac09368a963d4"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 41,
+     "queue_ms": 686,
+     "total_ms": 732,
+     "case": 1,
+     "result": "b1377104584bd31581cd16745e5561689a356247d5cac34f0da16fc8ea8e41ab"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 42,
+     "queue_ms": 737,
+     "total_ms": 785,
+     "case": 2,
+     "result": "c12878de3576cc2abc7e4c75536479e16d4789217b4d38ad8b71fb20422e4301"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 45,
+     "queue_ms": 781,
+     "total_ms": 856,
+     "case": 3,
+     "result": "65c0d293c498ad610d379baebdc14c2f480060f735e6e79e419b6eaff41288d6"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 40,
+     "queue_ms": 849,
+     "total_ms": 895,
+     "case": 4,
+     "result": "c6fecd2e4c98ff996bc622822643689f93121de7e7a762a215b82834017ecf15"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 43,
+     "queue_ms": 886,
+     "total_ms": 934,
+     "case": 5,
+     "result": "dcb9a392000207ece680097f7428c6f132922143d2f1a5e8e83e4bf5af831cdb"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 44,
+     "queue_ms": 930,
+     "total_ms": 980,
+     "case": 6,
+     "result": "02e9ba7d1c5d91ce5b359be17fd786e72843f143ff886b9678a97e01356ab4fa"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 50,
+     "queue_ms": 984,
+     "total_ms": 1041,
+     "case": 7,
+     "result": "957d3f77b8155fee54124de39fdb75d79304b6d5d39f4dc7955959c6db0550d8"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 42,
+     "queue_ms": 1043,
+     "total_ms": 1092,
+     "case": 8,
+     "result": "8a8ed4b484c782208573a6edbe00df31a55f9c6d12737020dd6aa0bf92be3638"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 41,
+     "queue_ms": 1091,
+     "total_ms": 1138,
+     "case": 9,
+     "result": "0ecaaa8af9c58c85e1b664abf77489ddc224c5c10aa8a08161cec15c08be24d7"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 43,
+     "queue_ms": 1129,
+     "total_ms": 1178,
+     "case": 10,
+     "result": "5b163e18c9c1fb6d32a92db5a42434e48ee18be7ea320ef0636a77d18e329807"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 45,
+     "queue_ms": 1177,
+     "total_ms": 1228,
+     "case": 11,
+     "result": "44ceeabf1afc6f1f6d57d06d1e1f2125486b69635865e279ec07a6c3b1bc1acf"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 77,
+     "queue_ms": 1237,
+     "total_ms": 1319,
+     "case": 12,
+     "result": "55f5111f83f0437716f56d755507745bf26b3b894b50a81a759a961a444738b2"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 44,
+     "queue_ms": 1311,
+     "total_ms": 1360,
+     "case": 13,
+     "result": "10663021ad16c295bea6bd5dd2ad8cf1b16f89f6a9cb18e7eb99825ba38208e4"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 42,
+     "queue_ms": 1354,
+     "total_ms": 1401,
+     "case": 14,
+     "result": "9297d9bbb33550ce7918a545aa4bd8db3e5b4843c9a23019a7865d06fafc2980"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 39,
+     "queue_ms": 1398,
+     "total_ms": 1442,
+     "case": 15,
+     "result": "7ab57676ccd7c1c9cecfe17648716a5fe0be65eb56309278ff9d956858843bb2"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 36,
+     "queue_ms": 1444,
+     "total_ms": 1486,
+     "case": 16,
+     "result": "21a3eda1a6d0a4477e380438f6948da86614239e41b48051adaac09368a963d4"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 44,
+     "queue_ms": 1489,
+     "total_ms": 1539,
+     "case": 17,
+     "result": "b1377104584bd31581cd16745e5561689a356247d5cac34f0da16fc8ea8e41ab"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 41,
+     "queue_ms": 1539,
+     "total_ms": 1585,
+     "case": 18,
+     "result": "c12878de3576cc2abc7e4c75536479e16d4789217b4d38ad8b71fb20422e4301"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 40,
+     "queue_ms": 1537,
+     "total_ms": 1583,
+     "case": 19,
+     "result": "65c0d293c498ad610d379baebdc14c2f480060f735e6e79e419b6eaff41288d6"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 83,
+     "queue_ms": 1587,
+     "total_ms": 1678,
+     "case": 20,
+     "result": "c6fecd2e4c98ff996bc622822643689f93121de7e7a762a215b82834017ecf15"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 52,
+     "queue_ms": 1685,
+     "total_ms": 1748,
+     "case": 21,
+     "result": "dcb9a392000207ece680097f7428c6f132922143d2f1a5e8e83e4bf5af831cdb"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 50,
+     "queue_ms": 1751,
+     "total_ms": 1810,
+     "case": 22,
+     "result": "02e9ba7d1c5d91ce5b359be17fd786e72843f143ff886b9678a97e01356ab4fa"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 48,
+     "queue_ms": 1791,
+     "total_ms": 1846,
+     "case": 23,
+     "result": "957d3f77b8155fee54124de39fdb75d79304b6d5d39f4dc7955959c6db0550d8"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 43,
+     "queue_ms": 1850,
+     "total_ms": 1900,
+     "case": 24,
+     "result": "8a8ed4b484c782208573a6edbe00df31a55f9c6d12737020dd6aa0bf92be3638"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 41,
+     "queue_ms": 1903,
+     "total_ms": 1951,
+     "case": 25,
+     "result": "0ecaaa8af9c58c85e1b664abf77489ddc224c5c10aa8a08161cec15c08be24d7"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 39,
+     "queue_ms": 1956,
+     "total_ms": 2000,
+     "case": 26,
+     "result": "5b163e18c9c1fb6d32a92db5a42434e48ee18be7ea320ef0636a77d18e329807"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 43,
+     "queue_ms": 2000,
+     "total_ms": 2051,
+     "case": 27,
+     "result": "44ceeabf1afc6f1f6d57d06d1e1f2125486b69635865e279ec07a6c3b1bc1acf"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 37,
+     "queue_ms": 2047,
+     "total_ms": 2089,
+     "case": 28,
+     "result": "55f5111f83f0437716f56d755507745bf26b3b894b50a81a759a961a444738b2"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 40,
+     "queue_ms": 2088,
+     "total_ms": 2134,
+     "case": 29,
+     "result": "10663021ad16c295bea6bd5dd2ad8cf1b16f89f6a9cb18e7eb99825ba38208e4"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 40,
+     "queue_ms": 2139,
+     "total_ms": 2184,
+     "case": 30,
+     "result": "9297d9bbb33550ce7918a545aa4bd8db3e5b4843c9a23019a7865d06fafc2980"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 39,
+     "queue_ms": 2180,
+     "total_ms": 2225,
+     "case": 31,
+     "result": "7ab57676ccd7c1c9cecfe17648716a5fe0be65eb56309278ff9d956858843bb2"
+    }
+   ]
+  },
+  {
+   "mode": "rebuild",
+   "titles": 1889,
+   "posts": 64,
+   "rows": [
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 160,
+     "queue_ms": 650,
+     "total_ms": 817,
+     "case": 0,
+     "result": "21a3eda1a6d0a4477e380438f6948da86614239e41b48051adaac09368a963d4"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 77,
+     "queue_ms": 817,
+     "total_ms": 900,
+     "case": 1,
+     "result": "b1377104584bd31581cd16745e5561689a356247d5cac34f0da16fc8ea8e41ab"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 72,
+     "queue_ms": 897,
+     "total_ms": 975,
+     "case": 2,
+     "result": "c12878de3576cc2abc7e4c75536479e16d4789217b4d38ad8b71fb20422e4301"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 123,
+     "queue_ms": 981,
+     "total_ms": 1110,
+     "case": 3,
+     "result": "65c0d293c498ad610d379baebdc14c2f480060f735e6e79e419b6eaff41288d6"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 74,
+     "queue_ms": 1113,
+     "total_ms": 1191,
+     "case": 4,
+     "result": "c6fecd2e4c98ff996bc622822643689f93121de7e7a762a215b82834017ecf15"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 85,
+     "queue_ms": 1186,
+     "total_ms": 1277,
+     "case": 5,
+     "result": "dcb9a392000207ece680097f7428c6f132922143d2f1a5e8e83e4bf5af831cdb"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 129,
+     "queue_ms": 1243,
+     "total_ms": 1378,
+     "case": 6,
+     "result": "02e9ba7d1c5d91ce5b359be17fd786e72843f143ff886b9678a97e01356ab4fa"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 75,
+     "queue_ms": 1476,
+     "total_ms": 1558,
+     "case": 7,
+     "result": "957d3f77b8155fee54124de39fdb75d79304b6d5d39f4dc7955959c6db0550d8"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 80,
+     "queue_ms": 1380,
+     "total_ms": 1466,
+     "case": 8,
+     "result": "8a8ed4b484c782208573a6edbe00df31a55f9c6d12737020dd6aa0bf92be3638"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 144,
+     "queue_ms": 1551,
+     "total_ms": 1701,
+     "case": 9,
+     "result": "0ecaaa8af9c58c85e1b664abf77489ddc224c5c10aa8a08161cec15c08be24d7"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 74,
+     "queue_ms": 1694,
+     "total_ms": 1773,
+     "case": 10,
+     "result": "5b163e18c9c1fb6d32a92db5a42434e48ee18be7ea320ef0636a77d18e329807"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 68,
+     "queue_ms": 1763,
+     "total_ms": 1837,
+     "case": 11,
+     "result": "44ceeabf1afc6f1f6d57d06d1e1f2125486b69635865e279ec07a6c3b1bc1acf"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 86,
+     "queue_ms": 1977,
+     "total_ms": 2070,
+     "case": 12,
+     "result": "55f5111f83f0437716f56d755507745bf26b3b894b50a81a759a961a444738b2"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 123,
+     "queue_ms": 1840,
+     "total_ms": 1968,
+     "case": 13,
+     "result": "10663021ad16c295bea6bd5dd2ad8cf1b16f89f6a9cb18e7eb99825ba38208e4"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 81,
+     "queue_ms": 2066,
+     "total_ms": 2153,
+     "case": 14,
+     "result": "9297d9bbb33550ce7918a545aa4bd8db3e5b4843c9a23019a7865d06fafc2980"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 114,
+     "queue_ms": 2146,
+     "total_ms": 2266,
+     "case": 15,
+     "result": "7ab57676ccd7c1c9cecfe17648716a5fe0be65eb56309278ff9d956858843bb2"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 74,
+     "queue_ms": 2265,
+     "total_ms": 2367,
+     "case": 16,
+     "result": "21a3eda1a6d0a4477e380438f6948da86614239e41b48051adaac09368a963d4"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 114,
+     "queue_ms": 2372,
+     "total_ms": 2493,
+     "case": 17,
+     "result": "b1377104584bd31581cd16745e5561689a356247d5cac34f0da16fc8ea8e41ab"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 72,
+     "queue_ms": 2494,
+     "total_ms": 2571,
+     "case": 18,
+     "result": "c12878de3576cc2abc7e4c75536479e16d4789217b4d38ad8b71fb20422e4301"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 78,
+     "queue_ms": 2570,
+     "total_ms": 2655,
+     "case": 19,
+     "result": "65c0d293c498ad610d379baebdc14c2f480060f735e6e79e419b6eaff41288d6"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 127,
+     "queue_ms": 2651,
+     "total_ms": 2786,
+     "case": 20,
+     "result": "c6fecd2e4c98ff996bc622822643689f93121de7e7a762a215b82834017ecf15"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 71,
+     "queue_ms": 2785,
+     "total_ms": 2864,
+     "case": 21,
+     "result": "dcb9a392000207ece680097f7428c6f132922143d2f1a5e8e83e4bf5af831cdb"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 75,
+     "queue_ms": 2858,
+     "total_ms": 2940,
+     "case": 22,
+     "result": "02e9ba7d1c5d91ce5b359be17fd786e72843f143ff886b9678a97e01356ab4fa"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 129,
+     "queue_ms": 2939,
+     "total_ms": 3077,
+     "case": 23,
+     "result": "957d3f77b8155fee54124de39fdb75d79304b6d5d39f4dc7955959c6db0550d8"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 73,
+     "queue_ms": 3082,
+     "total_ms": 3161,
+     "case": 24,
+     "result": "8a8ed4b484c782208573a6edbe00df31a55f9c6d12737020dd6aa0bf92be3638"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 76,
+     "queue_ms": 3150,
+     "total_ms": 3232,
+     "case": 25,
+     "result": "0ecaaa8af9c58c85e1b664abf77489ddc224c5c10aa8a08161cec15c08be24d7"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 142,
+     "queue_ms": 3194,
+     "total_ms": 3342,
+     "case": 26,
+     "result": "5b163e18c9c1fb6d32a92db5a42434e48ee18be7ea320ef0636a77d18e329807"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 72,
+     "queue_ms": 3319,
+     "total_ms": 3396,
+     "case": 27,
+     "result": "44ceeabf1afc6f1f6d57d06d1e1f2125486b69635865e279ec07a6c3b1bc1acf"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 71,
+     "queue_ms": 3401,
+     "total_ms": 3477,
+     "case": 28,
+     "result": "55f5111f83f0437716f56d755507745bf26b3b894b50a81a759a961a444738b2"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 115,
+     "queue_ms": 3475,
+     "total_ms": 3596,
+     "case": 29,
+     "result": "10663021ad16c295bea6bd5dd2ad8cf1b16f89f6a9cb18e7eb99825ba38208e4"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 85,
+     "queue_ms": 3605,
+     "total_ms": 3696,
+     "case": 30,
+     "result": "9297d9bbb33550ce7918a545aa4bd8db3e5b4843c9a23019a7865d06fafc2980"
+    },
+    {
+     "status": "succeeded",
+     "attempts": 1,
+     "work_ms": 114,
+     "queue_ms": 3680,
+     "total_ms": 3801,
+     "case": 31,
+     "result": "7ab57676ccd7c1c9cecfe17648716a5fe0be65eb56309278ff9d956858843bb2"
+    }
+   ]
+  }
+ ]
+}

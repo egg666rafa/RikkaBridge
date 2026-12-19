@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#103832" />
+    <meta
+      name="description"
+      content="RikkaBridge Support 技术支持工作台。两张工单、一次修复和两位客户的答复。逐步回放处理过程，重算 233 条公开 Issue 的分流结果。"
+    />
+    <title>工单回访 · RikkaBridge Support</title>
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="desk.css" />
+    <script src="receipts.js" defer></script>
+    <script src="desk.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到案例</a>
+    <header class="mast">
+      <div class="shell mast-inner">
+        <a class="brand" href="#followup" aria-label="RikkaBridge Support 首页"
+          ><img width="36" height="36" src="mark.svg" alt="" />RikkaBridge <span>Support</span></a
+        >
+        <nav aria-label="切换演示">
+          <a href="#followup" data-nav="flow">工单回访</a>
+          <a href="#triage" data-nav="triage">分流实验</a>
+          <a href="#speed" data-nav="speed">并发记录</a>
+        </nav>
+        <div class="tools">
+          <a class="repo" href="https://github.com/egg666rafa/RikkaBridge" aria-label="GitHub 源码"
+            ><i data-icon="code"></i><span>源码</span></a
+          >
+          <a class="film" href="#video"><i data-icon="play"></i>看视频</a>
+        </div>
+      </div>
+    </header>
+    <main class="shell" id="main" tabindex="-1">
+      <noscript
+        >演示需要 JavaScript。也可以直接查看<a
+          href="https://github.com/egg666rafa/RikkaBridge/tree/main/support"
+          >工作台截图和记录</a
+        >。</noscript
+      >
+      <section id="flow" hidden>
+        <div class="lead">
+          <div>
+            <p class="kicker"><i data-icon="ticket"></i>技术支持工作台<span></span>模拟工单</p>
+            <h1>同一次修复，两份回访结果</h1>
+            <p>两位客户都说，工具第一次能用，第二次就卡住了。</p>
+          </div>
+          <a class="restart" href="#report"><i data-icon="rewind"></i>从报障开始</a>
+        </div>
+        <div class="board">
+          <div id="scene" aria-live="polite"></div>
+          <div class="control">
+            <div class="steps" aria-label="回放步骤">
+              <a href="#report">核对报障</a><a href="#link">关联研发单</a><a href="#followup">逐单回访</a
+              ><a href="#reopen">重开工单</a>
+            </div>
+            <a id="next" class="primary" href="#reopen"></a>
+          </div>
+        </div>
+        <div class="under">
+          <div class="excerpt">
+            <i data-icon="eye"></i>
+            <div>
+              <h2 id="why"></h2>
+              <p id="explain"></p>
+            </div>
+          </div>
+          <div class="source-links">
+            <button type="button" id="screen"><i data-icon="image"></i>实机截图</button>
+            <a id="src" href="https://github.com/egg666rafa/RikkaBridge/tree/main/support"
+              >实现代码<i data-icon="arrowUp"></i
+            ></a>
+          </div>
+        </div>
+        <details class="probe">
+          <summary>Agent 用了哪四个只读工具？<i data-icon="plus"></i></summary>
+          <div class="four">
+            <article>
+              <b>01　复现条件</b>
+              <p>先查设备和版本。资料不全时，坐席可以直接发起追问。</p>
+              <code>inspect_case</code>
+            </article>
+            <article>
+              <b>02　相似报告</b>
+              <p>用 BM25 和 BGE 查找相似标题，保留可打开的原帖编号。</p>
+              <code>search_history</code>
+            </article>
+            <article>
+              <b>03　已审核的方案</b>
+              <p>核对症状和适用版本，跳过暂停引用的知识。</p>
+              <code>lookup_guides</code>
+            </article>
+            <article>
+              <b>04　在办研发单</b>
+              <p>列出同模块的候选，坐席核实后再决定是否合并。</p>
+              <code>find_defects</code>
+            </article>
+          </div>
+          <p>
+            四项工具只读。外部模型最多运行 6 轮、调用工具 18 次。回复须经坐席审核。<a
+              href="https://github.com/egg666rafa/RikkaBridge/blob/main/support/evidence/agent.png"
+              >查看一次 DeepSeek 诊断记录 ↗</a
+            >
+          </p>
+        </details>
+      </section>
+      <section id="triage-view" hidden>
+        <div class="lead">
+          <div>
+            <p class="kicker"><i data-icon="split"></i>工单分流<span></span>公开数据回放</p>
+            <h1>哪些标题值得再看一遍？</h1>
+            <p>BGE 为每条新标题找出 5 条相似的旧帖，用它们当时的标签投票，判断是缺陷还是需求。</p>
+          </div>
+        </div>
+        <div class="experiment">
+          <div class="panel policy">
+            <h2>交给 DeepSeek 复核的范围</h2>
+            <div class="choices" id="policies"></div>
+            <p class="muted">只复核标题，结果来自已保存的模型答复。切换范围不会发出新请求。</p>
+          </div>
+          <div class="panel graph" aria-live="polite">
+            <div class="summary">
+              <div><span>命中历史标签</span><strong id="rate"></strong></div>
+              <div><span>模型请求</span><strong id="calls"></strong></div>
+            </div>
+            <div id="plot" aria-label="每个方格代表一条工单"></div>
+            <div class="legend" id="legend"></div>
+            <p id="delta"></p>
+          </div>
+        </div>
+        <div class="panel evidence">
+          <div class="bar-head">
+            <h2>逐条查结果</h2>
+            <div class="controls">
+              <input type="search" id="query" aria-label="搜索标题或编号" placeholder="搜索标题或编号" />
+              <select aria-label="筛选结果" id="filter">
+                <option value="all">全部标题</option>
+                <option value="fix">纠正</option>
+                <option value="miss">改错</option>
+                <option value="same">维持原判</option>
+                <option value="skip">未复核</option>
+              </select>
+            </div>
+          </div>
+          <p class="hint">点票数查看当时的 5 条参考标题，点标题打开原帖。</p>
+          <div id="cases"></div>
+          <div class="pager">
+            <span id="count"></span><button id="prev" type="button">上一页</button
+            ><button id="more" type="button">下一页</button>
+          </div>
+        </div>
+        <p class="notes">
+          数据来自 RikkaHub 的 1,889 条公开 Issue 和 2,979 条事件。这里选了 233
+          条由其他账号在至少一分钟后首次标注缺陷或需求的标题。按发帖时间回放，只用当时已有的标签。记录反映分类是否符合历史标签。<a
+            href="https://github.com/egg666rafa/RikkaBridge/blob/main/support/evidence/triage.json"
+            >逐条记录 ↗</a
+          >　<a href="https://github.com/egg666rafa/RikkaBridge/blob/main/support/research/triage.py"
+            >复核代码 ↗</a
+          >
+        </p>
+      </section>
+      <section id="speed-view" hidden>
+        <div class="lead">
+          <div>
+            <p class="kicker"><i data-icon="clock"></i>本地诊断<span></span>并发测试</p>
+            <h1>提交两遍，一张工单只处理一次</h1>
+            <p>8 个客户端把每张工单提交两次。服务器按操作者和请求编号找回第一张工单。</p>
+          </div>
+        </div>
+        <div class="panel counters" id="counters"></div>
+        <div class="panel timings">
+          <div class="bar-head">
+            <h2>复用 BM25 索引，能省下多少时间？</h2>
+            <div id="metric">
+              <button type="button" data-metric="0">只看执行</button
+              ><button type="button" data-metric="1">加上排队</button>
+            </div>
+          </div>
+          <div id="batches" aria-live="polite"></div>
+          <p class="muted">每根竖线是一张工单，按耗时从短到长排列。每组 64 张，取第 61 张作为 P95。</p>
+        </div>
+        <p class="notes">
+          四轮交替测试，单个本地诊断线程、进程内 HTTP、预热的 BGE 和
+          PostgreSQL。两组使用相同工单，逐单核对诊断内容和检索顺序。<a
+            href="https://github.com/egg666rafa/RikkaBridge/blob/main/support/research/benchmark.py"
+            >测试脚本 ↗</a
+          >　<a href="https://github.com/egg666rafa/RikkaBridge/blob/main/support/evidence/benchmark.json"
+            >逐单耗时 ↗</a
+          >
+        </p>
+      </section>
+    </main>
+    <footer class="shell">
+      <span>RikkaBridge Support</span
+      ><a href="https://github.com/egg666rafa/RikkaBridge/tree/main/support"
+        >本地运行与测试 <i data-icon="arrowUp"></i
+      ></a>
+    </footer>
+    <dialog id="media" aria-labelledby="caption">
+      <header>
+        <strong id="caption"></strong
+        ><button aria-label="关闭" type="button" id="close"><i data-icon="x"></i></button>
+      </header>
+      <div id="viewer"></div>
+    </dialog>
+  </body>
+</html>

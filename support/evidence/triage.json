@@ -1,0 +1,7546 @@
+{
+ "source": "public-original-titles",
+ "history_sha": "f7c4685b9c77ff84173b5067d84b309abdbfdec98df21d76d4beed933accb475",
+ "policy": "BGE vote 3/5 only versus all titles; one normalized masked title per request, no IDs, examples or labels",
+ "model": "deepseek-flash",
+ "prompt_sha": "71238ca629ac96de83472555a8a34339f9d9849e8925c90e698e2a8f86e50e1b",
+ "inputs_sha": "2e27cc314262ac87f683508443f09ec02d59f0c7b776503372567b86b82f36e3",
+ "at": "2026-12-18T18:02:31.646281+00:00",
+ "rows": [
+  {
+   "id": 180,
+   "input_sha": "19e240e082648903a3f6a3c79559e171c9fdceadaa34e89974e1647c322c8450",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:00+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 47,
+     "hit": 0,
+     "ms": 647,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 182,
+   "input_sha": "2cee0483fc0fc3ac8bbcc3ea24e8e2c39df3e6f2281984c99f2d939693deff2b",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:01+00:00",
+     "model": "deepseek-flash",
+     "input": 113,
+     "output": 103,
+     "hit": 0,
+     "ms": 1080,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 184,
+   "input_sha": "afe0c2a9640c6231583ccb4a2c855370e6c692d4beec8a72432707827d027c98",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:01+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 53,
+     "hit": 0,
+     "ms": 436,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 185,
+   "input_sha": "145f4b8a6e0de51158e938b8ae4bd3c4a982e5580c742667f76efe7d61cf977a",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:02+00:00",
+     "model": "deepseek-flash",
+     "input": 104,
+     "output": 43,
+     "hit": 0,
+     "ms": 478,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 191,
+   "input_sha": "6bbc86fa99c34efc937f1bc8b8d57aa4119caf3527efca7fc13d668a45eff441",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:03+00:00",
+     "model": "deepseek-flash",
+     "input": 107,
+     "output": 42,
+     "hit": 0,
+     "ms": 708,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 193,
+   "input_sha": "3944ab6d7ed9dd0a6420e35d8373412c43272dd790179d91ba07a6b7b27c6c03",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:03+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 49,
+     "hit": 0,
+     "ms": 566,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 195,
+   "input_sha": "603369e6a2f1986c02843c572bde653ee8de695468dcf4aa479b53c0886110ff",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:04+00:00",
+     "model": "deepseek-flash",
+     "input": 104,
+     "output": 44,
+     "hit": 0,
+     "ms": 725,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 196,
+   "input_sha": "43874f39a0797905bb3323274f52895275a8334d4bd8cf581c5222194baee58a",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:41+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 69,
+     "hit": 0,
+     "ms": 557,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 207,
+   "input_sha": "c3e06ae36dda530d4cc632e4e4cd808095ce0d5a80be60318b92de4222ca73e4",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:42+00:00",
+     "model": "deepseek-flash",
+     "input": 116,
+     "output": 54,
+     "hit": 0,
+     "ms": 534,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 217,
+   "input_sha": "36c7076dfc44de62198dab478085d6da667d8f2d542e5f75bfa5a8aa53dec443",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:05+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 68,
+     "hit": 0,
+     "ms": 1397,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 219,
+   "input_sha": "f34eff0e1fed13f8ceea3539ad165647884ff808803d4ffb508eaf75c3fb955a",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:43+00:00",
+     "model": "deepseek-flash",
+     "input": 104,
+     "output": 57,
+     "hit": 0,
+     "ms": 910,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 220,
+   "input_sha": "db3b996871b4fdf2b7265ec367dc605624be022980afec4df569c2176d4c242a",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:44+00:00",
+     "model": "deepseek-flash",
+     "input": 108,
+     "output": 236,
+     "hit": 0,
+     "ms": 1430,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 222,
+   "input_sha": "00b23c39f6952f905a2add2dc166ab55da3502671af70c91cf6476a436dfaeaa",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:45+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 74,
+     "hit": 0,
+     "ms": 731,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 223,
+   "input_sha": "8709bc3840e31ab884e2141095f5549dae82292bec42cde80724c96ac941ac42",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:06+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 35,
+     "hit": 0,
+     "ms": 502,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 226,
+   "input_sha": "55aa3aaec7b0b6797c289f4950b130b6d734149809ddbb6466b6b2e489aa226f",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:07+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 57,
+     "hit": 0,
+     "ms": 981,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 228,
+   "input_sha": "304ba9a61b309afa0a5bd0c116bac64e138828196f9c6a2e627c583678c67b2e",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:08+00:00",
+     "model": "deepseek-flash",
+     "input": 107,
+     "output": 51,
+     "hit": 0,
+     "ms": 756,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 234,
+   "input_sha": "f76fc95c92ba77073ee7e08a53aac850595dd6f5bb861918f7a63f7f6313bb4d",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:46+00:00",
+     "model": "deepseek-flash",
+     "input": 101,
+     "output": 61,
+     "hit": 0,
+     "ms": 833,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 238,
+   "input_sha": "1514d5624ebbe51e4b3cd1894924de242199b554322027f3cf5a839bde52894c",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:08+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 53,
+     "hit": 0,
+     "ms": 618,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 239,
+   "input_sha": "338a0ef9b618c25d6106f20670044f854634ea200c6f62a0c8ff8702ed79d164",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:09+00:00",
+     "model": "deepseek-flash",
+     "input": 101,
+     "output": 62,
+     "hit": 0,
+     "ms": 1003,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 242,
+   "input_sha": "062b339acc7a5024267aca8dc78f751704b78dd7b044a3777f7fceaaa9b12c93",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:10+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 36,
+     "hit": 0,
+     "ms": 864,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 243,
+   "input_sha": "5a30b685a8bdeb5275b4c56fd560612af74bea4d7db260d922c9da4ba9c406da",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:11+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 49,
+     "hit": 0,
+     "ms": 535,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true
+  },
+  {
+   "id": 245,
+   "input_sha": "445ef48291245019f46760589c2f2cf8ee3d9ae3ede539b6d2f3a86e5be09881",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:11+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 38,
+     "hit": 0,
+     "ms": 704,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 250,
+   "input_sha": "4a7ad7428fe9f9b250d4472e96d1aea729acea00ce0e05de2620e4386c33d6d9",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:13+00:00",
+     "model": "deepseek-flash",
+     "input": 111,
+     "output": 240,
+     "hit": 0,
+     "ms": 2160,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 252,
+   "input_sha": "d90e2b60f2c5dc1cb44c45bf0c46da781e67bde9965c7feb9e2d54150478f733",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:46+00:00",
+     "model": "deepseek-flash",
+     "input": 111,
+     "output": 54,
+     "hit": 0,
+     "ms": 668,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 254,
+   "input_sha": "f3637b15aa4898e4921a0278939609f3cd7727abd179b7f140bf9a231c0e10e6",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:14+00:00",
+     "model": "deepseek-flash",
+     "input": 112,
+     "output": 66,
+     "hit": 0,
+     "ms": 796,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 255,
+   "input_sha": "02ebd0e06fe8421e6ef8052c046b0a1ede57cda690994c4d96ec82f004e98c73",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:47+00:00",
+     "model": "deepseek-flash",
+     "input": 107,
+     "output": 51,
+     "hit": 0,
+     "ms": 660,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 260,
+   "input_sha": "1823982ecfc45e8a273dfc2ac500a2b35d654c18972dc971628eedd534738986",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:48+00:00",
+     "model": "deepseek-flash",
+     "input": 103,
+     "output": 107,
+     "hit": 0,
+     "ms": 887,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 265,
+   "input_sha": "af0d4b16c4789588ac3083921c76691354c70242457eec578903a5e5e186503f",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:49+00:00",
+     "model": "deepseek-flash",
+     "input": 111,
+     "output": 36,
+     "hit": 0,
+     "ms": 498,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 272,
+   "input_sha": "b6099399dcf14cd5ea13b07eb0ed90a1080c15f6b911239d6ff3f6896e0bdeaa",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:15+00:00",
+     "model": "deepseek-flash",
+     "input": 107,
+     "output": 29,
+     "hit": 0,
+     "ms": 538,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 278,
+   "input_sha": "c491d345b083d0686968eade1d7442c38c7494314d98d0a34bd3b7459ee62c3e",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:15+00:00",
+     "model": "deepseek-flash",
+     "input": 109,
+     "output": 58,
+     "hit": 0,
+     "ms": 642,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 279,
+   "input_sha": "0f80f4f5eff902c166f28bce5fe331920130d4232983a482d835fe1eab4d88e0",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:49+00:00",
+     "model": "deepseek-flash",
+     "input": 109,
+     "output": 37,
+     "hit": 0,
+     "ms": 482,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 287,
+   "input_sha": "4cfc49e4e89a6fe199611edd420b1ea6a740e152439c2c279239846179db435f",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:49+00:00",
+     "model": "deepseek-flash",
+     "input": 107,
+     "output": 21,
+     "hit": 0,
+     "ms": 347,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 292,
+   "input_sha": "bf8a5b0d07c2149fd0a5f742cca0433c4623065ce0cfcdf51002fd246a4067a0",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:50+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 71,
+     "hit": 0,
+     "ms": 955,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 294,
+   "input_sha": "7960e3802ccfd5b582dc5bfd253993113cb5c486c79e92432051db7db79ec61f",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:51+00:00",
+     "model": "deepseek-flash",
+     "input": 103,
+     "output": 66,
+     "hit": 0,
+     "ms": 575,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 295,
+   "input_sha": "8e324615c717db367cb0ca3778569722168c0a8a9da4b3204a79e2b712bc69ec",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:16+00:00",
+     "model": "deepseek-flash",
+     "input": 103,
+     "output": 40,
+     "hit": 0,
+     "ms": 706,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 296,
+   "input_sha": "494447d97f900f5219cba918d5f64058d4c05fc9e2042ff6b47bb7ee51b23fe6",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:17+00:00",
+     "model": "deepseek-flash",
+     "input": 115,
+     "output": 59,
+     "hit": 0,
+     "ms": 708,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 298,
+   "input_sha": "6517339a37309fa8068f76117b97ae89c060d5ffd85b3604302af3ed34b516af",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:17+00:00",
+     "model": "deepseek-flash",
+     "input": 104,
+     "output": 39,
+     "hit": 0,
+     "ms": 514,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true
+  },
+  {
+   "id": 299,
+   "input_sha": "7dbaf0571574fbc36c074182f5b47d029bd67ea8a557ed761351e52dd777de2e",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:18+00:00",
+     "model": "deepseek-flash",
+     "input": 101,
+     "output": 22,
+     "hit": 0,
+     "ms": 416,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 300,
+   "input_sha": "808adf8d2691eaa18921614bb1b2760b981771535fa75073644bdf8c3d6c066f",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:20+00:00",
+     "model": "deepseek-flash",
+     "input": 112,
+     "output": 161,
+     "hit": 0,
+     "ms": 1901,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 301,
+   "input_sha": "d9116f73f613cfb672eeefc6dec6139fc9ce83b03ebc9aea1d36779dc8e93c89",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:52+00:00",
+     "model": "deepseek-flash",
+     "input": 112,
+     "output": 78,
+     "hit": 0,
+     "ms": 936,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false,
+   "reused": true
+  },
+  {
+   "id": 308,
+   "input_sha": "febcd12942347518c9c1b9b0c0907cd1bd8d84d8bcc599cb8d3596632d57491f",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:21+00:00",
+     "model": "deepseek-flash",
+     "input": 104,
+     "output": 119,
+     "hit": 0,
+     "ms": 1474,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 311,
+   "input_sha": "53061d78f7c117987ab04c848bb564ee7ea0f414d8cd8599c6ed47d96b6b3ad9",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:22+00:00",
+     "model": "deepseek-flash",
+     "input": 103,
+     "output": 54,
+     "hit": 0,
+     "ms": 635,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 313,
+   "input_sha": "b47f82bcfd0b2c53bc4dc66444d7565f080907147239568b3b023a7acd16532b",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:22+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 42,
+     "hit": 0,
+     "ms": 520,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 314,
+   "input_sha": "92b97bbcb68debb7e985ff5f0faaea60cc141598dcafb3a58d5d70243bfeba5f",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:23+00:00",
+     "model": "deepseek-flash",
+     "input": 112,
+     "output": 58,
+     "hit": 0,
+     "ms": 651,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 316,
+   "input_sha": "b645d941945df5d7e1b8bad573395e3e97490dd943b52215482507c2cbd7b820",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:24+00:00",
+     "model": "deepseek-flash",
+     "input": 103,
+     "output": 49,
+     "hit": 0,
+     "ms": 633,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 319,
+   "input_sha": "414f24f6e2d966d02be3e39fa2c252cb35f8d84e159737627e0061415a4bde40",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:24+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 39,
+     "hit": 0,
+     "ms": 487,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 323,
+   "input_sha": "817f81b29b6a3825767c3248d72eeeb4a504925af9abafd1ec0c15ceca59a5b6",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:25+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 41,
+     "hit": 0,
+     "ms": 663,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 326,
+   "input_sha": "ddd6ae10f4d323b7302028f52376f7fdaa1f9997f9612b24795587fec5b04ca8",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:52+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 58,
+     "hit": 0,
+     "ms": 495,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 327,
+   "input_sha": "11438591b6a56b5ea59efcb044ccdd3246a8d5251ac1c82c25ddc72d24887fe0",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:26+00:00",
+     "model": "deepseek-flash",
+     "input": 109,
+     "output": 124,
+     "hit": 0,
+     "ms": 1495,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 333,
+   "input_sha": "83205d05262b070e01483ca7232cdf1278059303a11fe9ce55fcf2f0a6c18489",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:27+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 58,
+     "hit": 0,
+     "ms": 770,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 337,
+   "input_sha": "2b8dfec4d1c2778ff231d02618853991f3db7c6f0ab829b27b2ae7d2cf3e4147",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:28+00:00",
+     "model": "deepseek-flash",
+     "input": 104,
+     "output": 126,
+     "hit": 0,
+     "ms": 1314,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 338,
+   "input_sha": "2b8c535679c0235b8d3cedabb47a332946ae8cb80477adcb6965d26b54135bb5",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:29+00:00",
+     "model": "deepseek-flash",
+     "input": 107,
+     "output": 62,
+     "hit": 0,
+     "ms": 701,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 351,
+   "input_sha": "d291df864bbaadfebda5f10e6de73328a6b5a40cb974e51e8622a68558b16973",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:53+00:00",
+     "model": "deepseek-flash",
+     "input": 101,
+     "output": 31,
+     "hit": 0,
+     "ms": 578,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 353,
+   "input_sha": "c923bd1ec963de9acbc936745e56a7547ac0292e39692a5511cb73c0074d949a",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:30+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 109,
+     "hit": 0,
+     "ms": 1125,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 356,
+   "input_sha": "5ce08a90e360b4d92de907ad2b94cf3e71f184157f04b7192a295fe1e7bfdd2b",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:31+00:00",
+     "model": "deepseek-flash",
+     "input": 104,
+     "output": 71,
+     "hit": 0,
+     "ms": 771,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 357,
+   "input_sha": "8d127453ca18e26e8f30592d2c738c57c5f0c8381043b2a3c0aba4c851b262a0",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:32+00:00",
+     "model": "deepseek-flash",
+     "input": 108,
+     "output": 53,
+     "hit": 0,
+     "ms": 641,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 359,
+   "input_sha": "ff53741c707c5df3a3a379eab2934c79a62984703d2a628bac8bfb5c50084ce5",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:53+00:00",
+     "model": "deepseek-flash",
+     "input": 117,
+     "output": 55,
+     "hit": 0,
+     "ms": 400,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 361,
+   "input_sha": "56cf1567f5f9498e1db50a05cac4271a8c98747a195d686130b8f9fe4d887647",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:32+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 31,
+     "hit": 0,
+     "ms": 503,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true
+  },
+  {
+   "id": 362,
+   "input_sha": "c292f1639383901de09abd5d4a89321abbb898b7c9252b2ee36d353a515c2098",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:33+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 104,
+     "hit": 0,
+     "ms": 970,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 378,
+   "input_sha": "649b093723895963c1730ec63798f59ea95f942664be2aac0d24274e85f32299",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:35+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 62,
+     "hit": 0,
+     "ms": 1867,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 379,
+   "input_sha": "9550a88e74adfdad4145f777c7f0dd811b7ba36b3843d4c0466fe7f74c518d7e",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:36+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 42,
+     "hit": 0,
+     "ms": 684,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 384,
+   "input_sha": "6a9d3aa562ea4f83824d9fa40806ed850f70aa2daf86fd77c11458aa582558df",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:54+00:00",
+     "model": "deepseek-flash",
+     "input": 101,
+     "output": 29,
+     "hit": 0,
+     "ms": 390,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 385,
+   "input_sha": "9112e9b61b238b38e597b6c20d91f453276242bd5fb439509110f6bc065374b7",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:36+00:00",
+     "model": "deepseek-flash",
+     "input": 110,
+     "output": 54,
+     "hit": 0,
+     "ms": 648,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 390,
+   "input_sha": "f93e8c11925883e2870d48408b84720545d1abcf21daa2dabcaf1098d0200c85",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:37+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 25,
+     "hit": 0,
+     "ms": 441,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 396,
+   "input_sha": "31e5126112e84ca96625ecd99c8adcd06be6ed36fddeab2e7bb7b443d249eeb3",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:37+00:00",
+     "model": "deepseek-flash",
+     "input": 101,
+     "output": 33,
+     "hit": 0,
+     "ms": 496,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 397,
+   "input_sha": "74c76f36eefdf08054f503a5eb42f83c9ad4e96e806bbc6e77bf15e147f3f57b",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:38+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 38,
+     "hit": 0,
+     "ms": 521,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 398,
+   "input_sha": "aeac6242c105bfce8dee2f526e5d82a59bb062a826ac8b3d13999329ba7eddc9",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:54+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 75,
+     "hit": 0,
+     "ms": 562,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 401,
+   "input_sha": "b90a3957e370c952b6ebe7b1badf2f3c65fc2870c16833fc7527390f0e1e72c5",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:38+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 57,
+     "hit": 0,
+     "ms": 678,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 405,
+   "input_sha": "1b5480373a7df72c4cb7ec5a9f8737b68b2c131f792ba9b9abbf03d4919fb286",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:55+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 30,
+     "hit": 0,
+     "ms": 463,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false,
+   "reused": true
+  },
+  {
+   "id": 406,
+   "input_sha": "a3384ccb938bcbbd9a69cd50f4de75d338048b9fed7f5eba5f8563b11f11af55",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:55+00:00",
+     "model": "deepseek-flash",
+     "input": 108,
+     "output": 36,
+     "hit": 0,
+     "ms": 606,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 410,
+   "input_sha": "9332f2b1bfdafbdc3f984178674ead20b1a7386ae9516344db3167ccaba137f3",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:39+00:00",
+     "model": "deepseek-flash",
+     "input": 107,
+     "output": 73,
+     "hit": 0,
+     "ms": 715,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true
+  },
+  {
+   "id": 414,
+   "input_sha": "32a8edb7524d19044cc93c136178327557eed9b9c3ac958920ad9cbc6a36657a",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:40+00:00",
+     "model": "deepseek-flash",
+     "input": 108,
+     "output": 57,
+     "hit": 0,
+     "ms": 767,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 430,
+   "input_sha": "b30275c4918b885b4b9a8ecac219bee78f2b30982612658f1b7bbe549af6fa56",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:41+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 149,
+     "hit": 0,
+     "ms": 1416,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 432,
+   "input_sha": "2d2a1b435a8077da8af1d53796467e781cbbe639d39ad36d4ee7be778f1b3388",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:42+00:00",
+     "model": "deepseek-flash",
+     "input": 108,
+     "output": 69,
+     "hit": 0,
+     "ms": 812,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 434,
+   "input_sha": "0674291f5fe91f8dc4d72b96c45b29f0c0abe7f94a7b7f7129e8949c7ac95fdf",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:43+00:00",
+     "model": "deepseek-flash",
+     "input": 110,
+     "output": 53,
+     "hit": 0,
+     "ms": 540,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 441,
+   "input_sha": "59437d75987f1a6da2bc767188d443806124daf8f716dfefd0cf3fd877f391e6",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:44+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 34,
+     "hit": 0,
+     "ms": 828,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 443,
+   "input_sha": "7d7d84247844a7637b83732b5b829efbb21ccd96b118c501cce0444f15f1d6e8",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:44+00:00",
+     "model": "deepseek-flash",
+     "input": 104,
+     "output": 42,
+     "hit": 0,
+     "ms": 577,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 456,
+   "input_sha": "b4c631fa4d339857b08188daf6dc9a87ce3e6936af5359e6846634386b5acdd9",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:56+00:00",
+     "model": "deepseek-flash",
+     "input": 104,
+     "output": 68,
+     "hit": 0,
+     "ms": 877,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 465,
+   "input_sha": "b6f7543d045bdf554c1bc929a8897399e11c8fb946351e5a87e891bb736cf0f9",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:45+00:00",
+     "model": "deepseek-flash",
+     "input": 115,
+     "output": 54,
+     "hit": 0,
+     "ms": 563,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 466,
+   "input_sha": "91efc6a6f8b32a6bfd6d9ebf964928752176fae0879a25bdae3d087c3033469b",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:45+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 59,
+     "hit": 0,
+     "ms": 609,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 471,
+   "input_sha": "0ae18b3084d8f12ed1564b36e8a9606b2f14ed9d5a55a6afc394eae6d72699a2",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:46+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 70,
+     "hit": 0,
+     "ms": 708,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 478,
+   "input_sha": "91c805d534f2fc6ea13308bf34180bda801a1b57231878dc0f66d5e9ee59b73f",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:47+00:00",
+     "model": "deepseek-flash",
+     "input": 109,
+     "output": 57,
+     "hit": 0,
+     "ms": 579,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 490,
+   "input_sha": "2b1227e24c383b50af2a1fea3357641dfddea6442d5efcb84be43b6dbb4cb456",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:57+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 95,
+     "hit": 0,
+     "ms": 912,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 492,
+   "input_sha": "102b513e147ddb9cdef97978bda1bdfd402ed7c488cd55c57f3e03b3b15d17a4",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:47+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 37,
+     "hit": 0,
+     "ms": 732,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 502,
+   "input_sha": "20e6c90d57bf1baf5d93f02dadbe6171a805aaa4c358f8495a761d25656ced29",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:48+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 54,
+     "hit": 0,
+     "ms": 451,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 503,
+   "input_sha": "c5635b775624685534fe7c12850dba8da9274fbaec3f146ed6cf5571a10ec3ff",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:49+00:00",
+     "model": "deepseek-flash",
+     "input": 103,
+     "output": 52,
+     "hit": 0,
+     "ms": 800,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 504,
+   "input_sha": "f5bac1decf8d8339f104b1ad37158dd14cd05cff5bae26273426430376955ca1",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:49+00:00",
+     "model": "deepseek-flash",
+     "input": 104,
+     "output": 44,
+     "hit": 0,
+     "ms": 524,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 507,
+   "input_sha": "a3bf62ab861d38c2610898375f25518a4b4b450acfb33ca46e03185bc4c7cdf0",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:50+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 38,
+     "hit": 0,
+     "ms": 448,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 509,
+   "input_sha": "82e50a89e3b03933ffce5363e0fa4b20b75104de04c5585cf2b69eacdbe7bd17",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:58+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 52,
+     "hit": 0,
+     "ms": 376,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 511,
+   "input_sha": "8b406ebb274c4e498ef97d1d8dfeafd069d52845e4b51a97c2ad4ed55c8be22a",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:50+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 36,
+     "hit": 0,
+     "ms": 552,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 514,
+   "input_sha": "c33d05f6d5e23029346418dff82d9f3fc38a853a6f3d21df4d9f7cc5f2ccc703",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:51+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 57,
+     "hit": 0,
+     "ms": 538,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 516,
+   "input_sha": "a7a96b9f110216be2028cb8c70836c01a5bfe4b0b9d4596f1a71a6997be7c247",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:51+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 57,
+     "hit": 0,
+     "ms": 667,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 517,
+   "input_sha": "34c37bb4e2af6bb95363b69b58aa524dc11217e9249bd2dc0647893394f8b7e1",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:52+00:00",
+     "model": "deepseek-flash",
+     "input": 104,
+     "output": 47,
+     "hit": 0,
+     "ms": 347,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 518,
+   "input_sha": "ed89b9b20573bb2ec208ea83b3bb11464068bc179c2f96b2a5b4ea2cb883ed81",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:58+00:00",
+     "model": "deepseek-flash",
+     "input": 110,
+     "output": 64,
+     "hit": 0,
+     "ms": 666,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 520,
+   "input_sha": "1aa2ce6e9d42a10431dbb015037d3674833b4f734f612a21ccc9053e919e51b7",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:53+00:00",
+     "model": "deepseek-flash",
+     "input": 114,
+     "output": 78,
+     "hit": 0,
+     "ms": 860,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 523,
+   "input_sha": "f8bd2382d12ec5fe93d53909a2be8eea1acae01e7750b22f90af29773dafcbc7",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:53+00:00",
+     "model": "deepseek-flash",
+     "input": 103,
+     "output": 39,
+     "hit": 0,
+     "ms": 529,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 528,
+   "input_sha": "713e2748a5bc75394e982f1bceee0c86741290a2a280a1e3f5969a44ccbc950f",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:59+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 44,
+     "hit": 0,
+     "ms": 422,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 538,
+   "input_sha": "f9035d83e78002f56d5f1d47eca54cf18603f487bfc62121dacf7fdfbb86e45a",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:54+00:00",
+     "model": "deepseek-flash",
+     "input": 104,
+     "output": 55,
+     "hit": 0,
+     "ms": 644,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 539,
+   "input_sha": "f02ff42ae7f8e5d9184d7ae39d76c46862c20068075c4c01c4e1f959e1d8f24b",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:55+00:00",
+     "model": "deepseek-flash",
+     "input": 115,
+     "output": 179,
+     "hit": 0,
+     "ms": 1351,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 544,
+   "input_sha": "446af618a90d0665681e736b410baa51c701a45128f833965ef51da23599eb90",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:56+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 49,
+     "hit": 0,
+     "ms": 527,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 547,
+   "input_sha": "6ecac921ab4c974700ac2faba624347b90bb176e69ce42c2b95f71e1b82028fd",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:56+00:00",
+     "model": "deepseek-flash",
+     "input": 107,
+     "output": 40,
+     "hit": 0,
+     "ms": 523,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 548,
+   "input_sha": "32bb32c6cd0be37bd08937478ebd36d42a153f6368d6ba1d7e576236f1eefd97",
+   "usage": [
+    {
+     "at": "2026-12-18T17:41:59+00:00",
+     "model": "deepseek-flash",
+     "input": 191,
+     "output": 53,
+     "hit": 0,
+     "ms": 476,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false,
+   "reused": true
+  },
+  {
+   "id": 551,
+   "input_sha": "92ec53f64e76ebca4dca8453e892ae135597fff8fcf4a44c7faa1c453feaf781",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:57+00:00",
+     "model": "deepseek-flash",
+     "input": 114,
+     "output": 68,
+     "hit": 0,
+     "ms": 682,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 552,
+   "input_sha": "9b63974af05c09b1152042c7f05394fccb752e056dae86dc53fa25c1a30be094",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:00+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 48,
+     "hit": 0,
+     "ms": 425,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 559,
+   "input_sha": "8c782cb2326eb09ca1ca4b8905d2100258fab632cf02582645a036404a5d8c03",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:57+00:00",
+     "model": "deepseek-flash",
+     "input": 104,
+     "output": 46,
+     "hit": 0,
+     "ms": 346,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 561,
+   "input_sha": "bfe70074ecdd08c16bd6f9eb6d84dd233142afdae58604ff78f240b1d9a779ef",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:58+00:00",
+     "model": "deepseek-flash",
+     "input": 115,
+     "output": 41,
+     "hit": 0,
+     "ms": 576,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 564,
+   "input_sha": "9f9a0cd9c49a26704c538872fc4117b04b25106d935f7909fd9bf78cac4ca8eb",
+   "usage": [
+    {
+     "at": "2026-12-18T18:00:58+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 24,
+     "hit": 0,
+     "ms": 445,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 568,
+   "input_sha": "11f62ada858113d6123829f80f69d6929131df8f23a53e13846893f563fe7482",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:00+00:00",
+     "model": "deepseek-flash",
+     "input": 123,
+     "output": 189,
+     "hit": 0,
+     "ms": 1528,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true
+  },
+  {
+   "id": 569,
+   "input_sha": "a70b44842d7630f1f7a7d3d015d92d06556e54cdf20bfd6c235572baaece1add",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:00+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 37,
+     "hit": 0,
+     "ms": 347,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 574,
+   "input_sha": "86f602a1cdc7edf3c57c53579b0ceb8f028d71c4f23ac4659ab4010f49ba5f52",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:00+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 26,
+     "hit": 0,
+     "ms": 452,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 579,
+   "input_sha": "de489fb15704835d9ebd3fdc913b9e7f58bcff3968b121a2892d17d011a77b67",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:01+00:00",
+     "model": "deepseek-flash",
+     "input": 107,
+     "output": 51,
+     "hit": 0,
+     "ms": 543,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 580,
+   "input_sha": "d45c30192830bd2e2347f880519208c51b1d6ca4d2d37cacc8fd3ce7dd716bf2",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:01+00:00",
+     "model": "deepseek-flash",
+     "input": 112,
+     "output": 42,
+     "hit": 0,
+     "ms": 445,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 593,
+   "input_sha": "beada834f5c38d316ecc624683c50a6bf305f6a992a72161cf4174346790255b",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:02+00:00",
+     "model": "deepseek-flash",
+     "input": 110,
+     "output": 50,
+     "hit": 0,
+     "ms": 389,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 598,
+   "input_sha": "e5eb603e4bfad709a3238eae5b80cff4f0187648322446cb1b7cad1995fc85d8",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:02+00:00",
+     "model": "deepseek-flash",
+     "input": 107,
+     "output": 65,
+     "hit": 0,
+     "ms": 671,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 604,
+   "input_sha": "57d8f024de702457e5808a33724e1e42dc4c59564e73e286383c107582040712",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:03+00:00",
+     "model": "deepseek-flash",
+     "input": 109,
+     "output": 35,
+     "hit": 0,
+     "ms": 376,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 609,
+   "input_sha": "037cef3bbdceb4c9866cb3286dcfaf3ed7560a93fd0eecd1374dfedca16fb773",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:03+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 51,
+     "hit": 0,
+     "ms": 528,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 610,
+   "input_sha": "9c1a02a62833ffd97b590f3d794d10871405e06b533fa2468bd5f3203ebeb084",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:04+00:00",
+     "model": "deepseek-flash",
+     "input": 111,
+     "output": 51,
+     "hit": 0,
+     "ms": 596,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 616,
+   "input_sha": "f024cf25a19e0aceb5a7bd082697fd4b9790418240be7b15014957f6ad0475b8",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:01+00:00",
+     "model": "deepseek-flash",
+     "input": 114,
+     "output": 51,
+     "hit": 0,
+     "ms": 1058,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 618,
+   "input_sha": "ae160f3fdedb51abf34c9bd6edbc4f63858f1c1ce29da4cc857ba3129357cbe7",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:04+00:00",
+     "model": "deepseek-flash",
+     "input": 111,
+     "output": 47,
+     "hit": 0,
+     "ms": 540,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 634,
+   "input_sha": "c4cc86ad2c8a02514abfb040adf5657591e1e15d1c4c497bb1502db44e8b705c",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:05+00:00",
+     "model": "deepseek-flash",
+     "input": 107,
+     "output": 62,
+     "hit": 0,
+     "ms": 732,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 638,
+   "input_sha": "bc9485fa33188fcf7dcd50ae92ba05a0ab17f9d4a81bf30cc0040ad1a10dd5d7",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:06+00:00",
+     "model": "deepseek-flash",
+     "input": 103,
+     "output": 47,
+     "hit": 0,
+     "ms": 493,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 639,
+   "input_sha": "7233b1ea935e3cbd2ac2d7e982b3940b2ea87d45e61503685f421f62118f3b79",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:06+00:00",
+     "model": "deepseek-flash",
+     "input": 108,
+     "output": 16,
+     "hit": 0,
+     "ms": 739,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 654,
+   "input_sha": "d020d5b264f194daba9b48c35ec8b7f8a574594e3232710ea8ee0d42d2c210f5",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:01+00:00",
+     "model": "deepseek-flash",
+     "input": 107,
+     "output": 39,
+     "hit": 0,
+     "ms": 488,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 655,
+   "input_sha": "ce097b02b3a903025dd458dc44ff72d2379988c3cf5b511e342ee373fc866543",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:02+00:00",
+     "model": "deepseek-flash",
+     "input": 127,
+     "output": 55,
+     "hit": 0,
+     "ms": 595,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 660,
+   "input_sha": "e069460831e851b6d8e65057d1162c40035fdb088d8cfa5e410c527c6b3a7ffc",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:07+00:00",
+     "model": "deepseek-flash",
+     "input": 110,
+     "output": 53,
+     "hit": 0,
+     "ms": 563,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 661,
+   "input_sha": "781003db83d61785fdc65cf62787dbab67d2db0ad359ff4ac87c6d42219a8e5a",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:03+00:00",
+     "model": "deepseek-flash",
+     "input": 108,
+     "output": 50,
+     "hit": 0,
+     "ms": 564,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 670,
+   "input_sha": "b93ee3bd5e55b70219961c95fa28817fcc4f9204c5126306822b553df86b3e7c",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:08+00:00",
+     "model": "deepseek-flash",
+     "input": 107,
+     "output": 51,
+     "hit": 0,
+     "ms": 727,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 671,
+   "input_sha": "a5c570f1949bf263b6b831bcee7536a73b735f8f63df18b0ab578a882f8fd748",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:08+00:00",
+     "model": "deepseek-flash",
+     "input": 111,
+     "output": 63,
+     "hit": 0,
+     "ms": 679,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 677,
+   "input_sha": "40e4a6399eea7b412d0c9748d3092c510a4518356e51d60e6018652c1d3c821f",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:03+00:00",
+     "model": "deepseek-flash",
+     "input": 107,
+     "output": 67,
+     "hit": 0,
+     "ms": 597,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 681,
+   "input_sha": "600b3e989700317bace288e97d36c6788a0b36ec3642559945ba5c4fd775cd29",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:09+00:00",
+     "model": "deepseek-flash",
+     "input": 103,
+     "output": 45,
+     "hit": 0,
+     "ms": 584,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 685,
+   "input_sha": "6e67bacf6f913877a3326a67dbc096828c3d69721f7400a6b40b58bb0ebc0ac9",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:09+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 21,
+     "hit": 0,
+     "ms": 322,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 686,
+   "input_sha": "e04e0aa259bfb49109d44e4410b7622534bb394ace84dfe93428349119cdd1d3",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:04+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 62,
+     "hit": 0,
+     "ms": 691,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 687,
+   "input_sha": "70cae8068afb2aa030c46c065465b0a7549017a1aa0e9758fabd7dc37ccf195d",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:10+00:00",
+     "model": "deepseek-flash",
+     "input": 111,
+     "output": 48,
+     "hit": 0,
+     "ms": 557,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 697,
+   "input_sha": "28d9dbd59424613cf3edd7287a4de2a12b7253edabab086c0c2809cfde262ff1",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:05+00:00",
+     "model": "deepseek-flash",
+     "input": 109,
+     "output": 142,
+     "hit": 0,
+     "ms": 756,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 704,
+   "input_sha": "2ce1d06b8efebdd5035e61b64a76a3df9e6ab5be5eb1d4b2b7387342bad13fb5",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:11+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 108,
+     "hit": 0,
+     "ms": 821,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 705,
+   "input_sha": "3db9f804e14fd0fce82f2e0445c8c05ba65be371d0a5617e2c41d69080dd3c5c",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:11+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 44,
+     "hit": 0,
+     "ms": 489,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 707,
+   "input_sha": "855cb636fe8a6ce6e678ffe2bc0fdb348765e25619c2eb3ac32454b22a7fc899",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:12+00:00",
+     "model": "deepseek-flash",
+     "input": 107,
+     "output": 104,
+     "hit": 0,
+     "ms": 1243,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true
+  },
+  {
+   "id": 708,
+   "input_sha": "bfaf30b0918d5ba1776f26b11f7f482b66cb2d30dd4021d5930c69c8438418f8",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:08+00:00",
+     "model": "deepseek-flash",
+     "input": 109,
+     "output": 177,
+     "hit": 0,
+     "ms": 3059,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false,
+   "reused": true
+  },
+  {
+   "id": 712,
+   "input_sha": "787c30f30e68e1674cd70695629cf662168d43b295d69a4d8123f18029dce62c",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:09+00:00",
+     "model": "deepseek-flash",
+     "input": 103,
+     "output": 45,
+     "hit": 0,
+     "ms": 1279,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 713,
+   "input_sha": "f3a1e0a8cbe2cadbf0cd6b1bc8b994d6dbc924c755442401ee79f59344606652",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:14+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 255,
+     "hit": 0,
+     "ms": 2030,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 714,
+   "input_sha": "3fbc5a085c8dfb2395e1b2f6ba1014310bf24a4000b219d31c0b86999913b7b0",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:15+00:00",
+     "model": "deepseek-flash",
+     "input": 108,
+     "output": 31,
+     "hit": 0,
+     "ms": 425,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 726,
+   "input_sha": "a2b3192f2662c445477943de64a7dbc56ecae066e530a7de0b90072cbb2599ce",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:11+00:00",
+     "model": "deepseek-flash",
+     "input": 115,
+     "output": 49,
+     "hit": 0,
+     "ms": 1505,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false,
+   "reused": true
+  },
+  {
+   "id": 728,
+   "input_sha": "2b9d0fe817446d2e10159da32f43499cddb9ed6a504c897f5fd797cf590b09f9",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:15+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 52,
+     "hit": 0,
+     "ms": 602,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 729,
+   "input_sha": "3741d659e8eca4a4fa48f35b6bcb281a5eaa66da706b74612947f6c72003252b",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:16+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 43,
+     "hit": 0,
+     "ms": 537,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 730,
+   "input_sha": "a8ee88d340c7e305aecb44d57753ba11303d694a2f0e12189869ee43a6df4bbd",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:16+00:00",
+     "model": "deepseek-flash",
+     "input": 115,
+     "output": 36,
+     "hit": 0,
+     "ms": 482,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 736,
+   "input_sha": "21352965b46b5bbf4b582c1ce884370bd3a5bc6e80bdec0a04fdae36e0914a73",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:17+00:00",
+     "model": "deepseek-flash",
+     "input": 104,
+     "output": 30,
+     "hit": 0,
+     "ms": 491,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 739,
+   "input_sha": "a6ec4dada21f40125c9e3273a7f54a1e35bcdf614ea97a251590584d45c0a491",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:18+00:00",
+     "model": "deepseek-flash",
+     "input": 137,
+     "output": 61,
+     "hit": 0,
+     "ms": 769,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 744,
+   "input_sha": "865655570e5235f799b3fae5908dccfc3f843115e36ebc66ea733decc7cdb52c",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:18+00:00",
+     "model": "deepseek-flash",
+     "input": 113,
+     "output": 34,
+     "hit": 0,
+     "ms": 506,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true
+  },
+  {
+   "id": 746,
+   "input_sha": "809c5a2bc9a037a205faf4714a55eef6dec5a469cd4ab49e9938069e7f9a6942",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:11+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 35,
+     "hit": 0,
+     "ms": 649,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 747,
+   "input_sha": "9e298309d1f47bcbc2b98899c8e3fb528427641c80b316322891dc1805ea3299",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:19+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 49,
+     "hit": 0,
+     "ms": 536,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 751,
+   "input_sha": "4201a02b24ca1b0a4dd1a90db665fe3fe2c08e5517b97a87a69d934c458c1189",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:12+00:00",
+     "model": "deepseek-flash",
+     "input": 104,
+     "output": 111,
+     "hit": 0,
+     "ms": 1176,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 753,
+   "input_sha": "8833ac69371ff6768cac97e306712bc5310c448939f724e406b6f6cc911a9a49",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:19+00:00",
+     "model": "deepseek-flash",
+     "input": 103,
+     "output": 30,
+     "hit": 0,
+     "ms": 404,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 754,
+   "input_sha": "02b3f4c58a0347f070899bf9cf024c4aee40c611c67b9706a922932f626ec17a",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:14+00:00",
+     "model": "deepseek-flash",
+     "input": 116,
+     "output": 53,
+     "hit": 0,
+     "ms": 1879,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 755,
+   "input_sha": "67f968343daa4ee29721acbcbae583b8afee8ebc98cba9398af06a23a40c441b",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:16+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 109,
+     "hit": 0,
+     "ms": 2121,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 756,
+   "input_sha": "5bf87de76d0fd248d2c8ade51c49f7fe498751d3384303f38dbec39fa902f910",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:20+00:00",
+     "model": "deepseek-flash",
+     "input": 113,
+     "output": 56,
+     "hit": 0,
+     "ms": 659,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 757,
+   "input_sha": "ab9341ceef792c5facde40599ce68a66774fb5bc73b9917104fa210a4dae1751",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:20+00:00",
+     "model": "deepseek-flash",
+     "input": 111,
+     "output": 28,
+     "hit": 0,
+     "ms": 616,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 759,
+   "input_sha": "c91c8942050f74794ca412a4e717787bff2a6c79e46a3e3e52834462f6f1846f",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:21+00:00",
+     "model": "deepseek-flash",
+     "input": 108,
+     "output": 58,
+     "hit": 0,
+     "ms": 677,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 763,
+   "input_sha": "6e04b385394dab96e8c5e2990b52e885e1b30b4dd95d7291b0ea7cfae51f3b64",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:23+00:00",
+     "model": "deepseek-flash",
+     "input": 107,
+     "output": 141,
+     "hit": 0,
+     "ms": 1505,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 769,
+   "input_sha": "142463a28e1f3e393594e90c7bc006c8b3ee4c42787ecab40c602367a2bef12f",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:23+00:00",
+     "model": "deepseek-flash",
+     "input": 110,
+     "output": 34,
+     "hit": 0,
+     "ms": 526,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 770,
+   "input_sha": "e23e4f780b27d012242f9b9149761d40003bcc85b88bb88fabe800a7e7e1672d",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:24+00:00",
+     "model": "deepseek-flash",
+     "input": 108,
+     "output": 41,
+     "hit": 0,
+     "ms": 542,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 787,
+   "input_sha": "b339ce223ddaf757044eee59d65c6942ea4be4844bba055ee7c682834bb23c76",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:17+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 52,
+     "hit": 0,
+     "ms": 660,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 788,
+   "input_sha": "2ebb0fd1745a487ab84f4d0f9f7534a8b56355ec365287721ef6265d7f6d5523",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:24+00:00",
+     "model": "deepseek-flash",
+     "input": 107,
+     "output": 44,
+     "hit": 0,
+     "ms": 571,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 791,
+   "input_sha": "0a6f90f89a1ae82f1aaf494d3b7eec9dc1029e781f98388a754a757018265e19",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:25+00:00",
+     "model": "deepseek-flash",
+     "input": 114,
+     "output": 122,
+     "hit": 0,
+     "ms": 1201,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 802,
+   "input_sha": "07e243ac67cd30e4f8260a540ecd82736f2c4c11f4801d4380393eac70995e9f",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:26+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 35,
+     "hit": 0,
+     "ms": 515,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true
+  },
+  {
+   "id": 804,
+   "input_sha": "69511144b5152593917180b5416a34cc893d577e0a5a449dd4fc24090766661c",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:18+00:00",
+     "model": "deepseek-flash",
+     "input": 112,
+     "output": 162,
+     "hit": 0,
+     "ms": 851,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 813,
+   "input_sha": "e51ff547bbe2c3fef683916840159fc936d2a513186ffdfb328b4b42b192a7ee",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:27+00:00",
+     "model": "deepseek-flash",
+     "input": 101,
+     "output": 112,
+     "hit": 0,
+     "ms": 1212,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 814,
+   "input_sha": "161cabd8ce3f0c556b7f691629f2e49ed097eefe60868e8d6d1b9c87ffed47fc",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:19+00:00",
+     "model": "deepseek-flash",
+     "input": 103,
+     "output": 40,
+     "hit": 0,
+     "ms": 619,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 821,
+   "input_sha": "83210b81ec4c0ad27d7fb4c62d86dcbc165b1583e7b9bbf23a90dec07e0dd4a7",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:28+00:00",
+     "model": "deepseek-flash",
+     "input": 109,
+     "output": 31,
+     "hit": 0,
+     "ms": 419,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 822,
+   "input_sha": "3248cd0ebbdfa7cafd96c0f454e86b6b3f2bee6ea7ba080ddcfa59df8d9d223e",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:29+00:00",
+     "model": "deepseek-flash",
+     "input": 110,
+     "output": 201,
+     "hit": 0,
+     "ms": 1760,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 823,
+   "input_sha": "81ad80e645bdb64721f8200cd0aa2155389c10a2f9ceabfdf4d00d114ef5dbd9",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:30+00:00",
+     "model": "deepseek-flash",
+     "input": 107,
+     "output": 45,
+     "hit": 0,
+     "ms": 569,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 826,
+   "input_sha": "11748bda540f8e89b234744a9ed914877f95276848024d1818366322a8385205",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:31+00:00",
+     "model": "deepseek-flash",
+     "input": 101,
+     "output": 72,
+     "hit": 0,
+     "ms": 1135,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 831,
+   "input_sha": "98ec5524d8527f21dc4e2488d1607d89ee0c7965b4cb88ec2598b5aca2df8d04",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:20+00:00",
+     "model": "deepseek-flash",
+     "input": 110,
+     "output": 54,
+     "hit": 0,
+     "ms": 1222,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 852,
+   "input_sha": "7d783f8c794392901a522cce7a744b3a489de2815086c647656883878cf19efa",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:32+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 33,
+     "hit": 0,
+     "ms": 540,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true
+  },
+  {
+   "id": 853,
+   "input_sha": "87caf8d0edd97a1c521ff281536c01c37e89ff86bf1a52db9fe28ff1375e7401",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:21+00:00",
+     "model": "deepseek-flash",
+     "input": 103,
+     "output": 62,
+     "hit": 0,
+     "ms": 956,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 854,
+   "input_sha": "d754eac3545cb2eacc1123884e66539df7cb369c07b4c9d8d97641a65da68925",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:32+00:00",
+     "model": "deepseek-flash",
+     "input": 113,
+     "output": 67,
+     "hit": 0,
+     "ms": 644,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 863,
+   "input_sha": "ca462c253effffd0124679e0eed6226abc43c5e5de7cd3da12bc948b0fbfba85",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:33+00:00",
+     "model": "deepseek-flash",
+     "input": 109,
+     "output": 63,
+     "hit": 0,
+     "ms": 718,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 867,
+   "input_sha": "f5642541b6447121626935face16b7a2dfbed84903ad79e03c6b7197981c60e3",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:22+00:00",
+     "model": "deepseek-flash",
+     "input": 101,
+     "output": 57,
+     "hit": 0,
+     "ms": 815,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 873,
+   "input_sha": "1762b2057dd951bc11afbe45c571c8a4c618ba963effebbafc3797aa3b03dc97",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:34+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 66,
+     "hit": 0,
+     "ms": 719,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 874,
+   "input_sha": "785fd5a586416bdca55d0683b07e02ccf71c5809e10e9dd30ceac6e4c77b3a29",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:34+00:00",
+     "model": "deepseek-flash",
+     "input": 109,
+     "output": 42,
+     "hit": 0,
+     "ms": 504,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 875,
+   "input_sha": "f5df682e53f8f5aa6c357052e10b98a469892962e5cc260d1835ea2fe4e134cb",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:35+00:00",
+     "model": "deepseek-flash",
+     "input": 131,
+     "output": 116,
+     "hit": 0,
+     "ms": 1205,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true
+  },
+  {
+   "id": 877,
+   "input_sha": "71e4d2651991d9f2a3a51d9bbb99af721e5f35d457a7de17b60f83c38245beef",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:22+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 45,
+     "hit": 0,
+     "ms": 953,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 878,
+   "input_sha": "a1bedf9cf31ba50d6909b41cfb347537d7ddf8d570ae5cf2804a00959badbbc4",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:36+00:00",
+     "model": "deepseek-flash",
+     "input": 114,
+     "output": 65,
+     "hit": 0,
+     "ms": 626,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 882,
+   "input_sha": "6a620008a07285e93668001ec4453f2e187a9a3ff222949220eaf46bdf0b414d",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:25+00:00",
+     "model": "deepseek-flash",
+     "input": 114,
+     "output": 81,
+     "hit": 0,
+     "ms": 2139,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false,
+   "reused": true
+  },
+  {
+   "id": 891,
+   "input_sha": "b77df2c6ba1b97267aeaf99524fe5b5b22b0a992c85256ed60e7639249e56f7d",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:40+00:00",
+     "model": "deepseek-flash",
+     "input": 112,
+     "output": 495,
+     "hit": 0,
+     "ms": 3632,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 893,
+   "input_sha": "6f4b49381b87beb2fbb70117576c784bc97bbb09ebfc5de6872196b81ff957f8",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:40+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 32,
+     "hit": 0,
+     "ms": 559,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 895,
+   "input_sha": "1d3245a408e407a39fc278a76bb1a59e229afe5f7b871865964211ea5a91fff5",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:41+00:00",
+     "model": "deepseek-flash",
+     "input": 110,
+     "output": 145,
+     "hit": 0,
+     "ms": 1218,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 896,
+   "input_sha": "4f331f3aec380109cf2bb9664de1500cd0e98f49ed30ac4290279921293258ce",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:42+00:00",
+     "model": "deepseek-flash",
+     "input": 103,
+     "output": 63,
+     "hit": 0,
+     "ms": 706,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 899,
+   "input_sha": "ae92dca40e2ffca974a888bb551cf0f9c231f43142b929def3aab4ac52d7ca76",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:25+00:00",
+     "model": "deepseek-flash",
+     "input": 109,
+     "output": 50,
+     "hit": 0,
+     "ms": 437,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 909,
+   "input_sha": "84c4f434c12d9652ac14193090777b09de24a03171d12f073b93f367bf86b27c",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:27+00:00",
+     "model": "deepseek-flash",
+     "input": 103,
+     "output": 254,
+     "hit": 0,
+     "ms": 2186,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false,
+   "reused": true
+  },
+  {
+   "id": 912,
+   "input_sha": "1c36f1c135cdec5fc74c5717354cca954a289db164c6421460a07ddbae5105e5",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:43+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 51,
+     "hit": 0,
+     "ms": 562,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 920,
+   "input_sha": "bde854866c40f83e8aeac41f7b4043210b9ba4a49a050ec6f696f47a79acf5f5",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:28+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 61,
+     "hit": 0,
+     "ms": 770,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 922,
+   "input_sha": "4adab39a487f20c4dcf528760efd1814c52361b9be81788c75f2e05db1c2cc10",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:29+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 30,
+     "hit": 0,
+     "ms": 495,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false,
+   "reused": true
+  },
+  {
+   "id": 926,
+   "input_sha": "db8892b6df09df2ce83f8d5498f988905463c4b7e1c0ac2da81d675486a76914",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:29+00:00",
+     "model": "deepseek-flash",
+     "input": 108,
+     "output": 55,
+     "hit": 0,
+     "ms": 761,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false,
+   "reused": true
+  },
+  {
+   "id": 936,
+   "input_sha": "3fa3f07c5e3b7d5054359380ac2e959ba46d453d6f3f240a279d76d720d23cdd",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:30+00:00",
+     "model": "deepseek-flash",
+     "input": 115,
+     "output": 69,
+     "hit": 0,
+     "ms": 1046,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 937,
+   "input_sha": "d99b0599eaa8d5e00125444dcd3f4169c7ecf4264b065f93bdb06bdfeaadb872",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:44+00:00",
+     "model": "deepseek-flash",
+     "input": 103,
+     "output": 69,
+     "hit": 0,
+     "ms": 807,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 939,
+   "input_sha": "6ebe57cfe671ad2f8ba5e8eea451f2ac2066423e2276320493b7925a168ff676",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:44+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 37,
+     "hit": 0,
+     "ms": 458,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 954,
+   "input_sha": "804fe9fd8bdc2474d614d346a11d3b239bccd566cf50f559dfe0c729d60c1a54",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:45+00:00",
+     "model": "deepseek-flash",
+     "input": 103,
+     "output": 80,
+     "hit": 0,
+     "ms": 794,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 970,
+   "input_sha": "13226c1bf5cf96021e7eef11323ce2d2434873f4d5c1ef6579c5d2689ae8947f",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:33+00:00",
+     "model": "deepseek-flash",
+     "input": 108,
+     "output": 407,
+     "hit": 0,
+     "ms": 3088,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 976,
+   "input_sha": "b51ad7f2b5abbbce0c5c5bb9a20750bb8989e608f811a6c11828288936942936",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:34+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 49,
+     "hit": 0,
+     "ms": 648,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 979,
+   "input_sha": "4da8d96e793eb5e88649b04af4e316bde7d2b65c37254099edda01353c072166",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:45+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 39,
+     "hit": 0,
+     "ms": 431,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 980,
+   "input_sha": "df4aeb62912b0440cf6344ae24cf330318132e79c86809458059b289cebbb804",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:35+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 40,
+     "hit": 0,
+     "ms": 694,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 994,
+   "input_sha": "eda741bd9ccc1aaea421b482072eea9badba61f015329524a505223cc4da76be",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:46+00:00",
+     "model": "deepseek-flash",
+     "input": 112,
+     "output": 52,
+     "hit": 0,
+     "ms": 568,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 997,
+   "input_sha": "99e935259c86077fee7eafc420cfd34e27d7bfc46a7730a0c9fd628e02be38dc",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:46+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 42,
+     "hit": 0,
+     "ms": 504,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 1008,
+   "input_sha": "28694315dea082966b80ef743d9a89031b214bd85d24e07cd081893a179fdf53",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:47+00:00",
+     "model": "deepseek-flash",
+     "input": 103,
+     "output": 56,
+     "hit": 0,
+     "ms": 654,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 1020,
+   "input_sha": "816e4bf431d298fc4314d2ee02edfa9c62e37795e442d49d52c8a92364929e1e",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:48+00:00",
+     "model": "deepseek-flash",
+     "input": 111,
+     "output": 140,
+     "hit": 0,
+     "ms": 1249,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 1028,
+   "input_sha": "f1faaaa0c4d0d11a3b17168c7ec3f2333f88aeb92dd8decbe3bbc484057d54ba",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:49+00:00",
+     "model": "deepseek-flash",
+     "input": 107,
+     "output": 58,
+     "hit": 0,
+     "ms": 649,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 1036,
+   "input_sha": "2681c151db90676786a0c20b7a5669a15c5ca53ec03f37d093f31f83f4790141",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:36+00:00",
+     "model": "deepseek-flash",
+     "input": 104,
+     "output": 167,
+     "hit": 0,
+     "ms": 803,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 1047,
+   "input_sha": "35ee612eea161dfb3033f85a2a804be0af359ed995b5d9d419ab583d0a7aedd8",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:36+00:00",
+     "model": "deepseek-flash",
+     "input": 123,
+     "output": 41,
+     "hit": 0,
+     "ms": 483,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 1071,
+   "input_sha": "fe6ab42fbf7d1ba37f05668d9754e1c1925769089639105260db870ff4a98d56",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:49+00:00",
+     "model": "deepseek-flash",
+     "input": 109,
+     "output": 59,
+     "hit": 0,
+     "ms": 561,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 1089,
+   "input_sha": "9d13b6c0b1224d97ea3cc051f3015fc7084b5c9693ab8180d843645578feca06",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:51+00:00",
+     "model": "deepseek-flash",
+     "input": 101,
+     "output": 207,
+     "hit": 0,
+     "ms": 1672,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 1090,
+   "input_sha": "305195d0a9f42286ba26956817fecb89a30464d9861cf03abd238beba0390777",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:52+00:00",
+     "model": "deepseek-flash",
+     "input": 108,
+     "output": 61,
+     "hit": 0,
+     "ms": 528,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 1096,
+   "input_sha": "88e20e3068de0275d334270c11ad67259f8195a4816d3d66bbc4868accf46e2e",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:53+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 125,
+     "hit": 0,
+     "ms": 1133,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 1105,
+   "input_sha": "bc394ec32acef6023f1a3606eab10891f5428bf27ae59cde0c024bf539fb3b40",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:54+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 93,
+     "hit": 0,
+     "ms": 793,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 1111,
+   "input_sha": "4ed8d42fc81058e9017f181513d9d009ed7c8c0e106c288a51972095ac2b949e",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:54+00:00",
+     "model": "deepseek-flash",
+     "input": 112,
+     "output": 62,
+     "hit": 0,
+     "ms": 525,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 1114,
+   "input_sha": "4658ad5c06046d3d199251bb287de6e80263b1a9dae1cfbdbfb8cf2b06649445",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:37+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 37,
+     "hit": 0,
+     "ms": 694,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 1123,
+   "input_sha": "4ab7f7bcc4e091d0acf391729c520a9594e81c0eb627c702922416cae800b874",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:37+00:00",
+     "model": "deepseek-flash",
+     "input": 112,
+     "output": 42,
+     "hit": 0,
+     "ms": 436,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 1147,
+   "input_sha": "5f57c872bf3f80230068bb4ee3135feefd4dde7a2cd96e642cbf468f67e5bd8d",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:39+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 34,
+     "hit": 0,
+     "ms": 1365,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 1154,
+   "input_sha": "9b886b9413c5b4b36643885c7011d15a48bb7de6551e8b0a01fb45f4c4846dbd",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:55+00:00",
+     "model": "deepseek-flash",
+     "input": 113,
+     "output": 54,
+     "hit": 0,
+     "ms": 530,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 1156,
+   "input_sha": "1c8b4f63fc0205164f2eb7d01a0bfb8ce1e794a800404deb00fbdf7d18d72f71",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:55+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 32,
+     "hit": 0,
+     "ms": 407,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 1161,
+   "input_sha": "b50e5a5f78dcd1565efb03e17e8e5320821eef7701d6f2e971ce43637acc80e0",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:56+00:00",
+     "model": "deepseek-flash",
+     "input": 115,
+     "output": 53,
+     "hit": 0,
+     "ms": 490,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 1168,
+   "input_sha": "ee73a92a351f884346f2386fd52bf098639c99dc4b7dcc27f3bf895388b16f07",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:56+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 47,
+     "hit": 0,
+     "ms": 547,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 1184,
+   "input_sha": "beae0e1c24489ca8ec0536efc33571a0e56bce7ff0d5ac1384b63418efef1f31",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:57+00:00",
+     "model": "deepseek-flash",
+     "input": 101,
+     "output": 33,
+     "hit": 0,
+     "ms": 420,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 1187,
+   "input_sha": "ac27e5b6862fac1f4070cb9e6422f9188c4ef0b41eb7cfcd92e66473800d0ddc",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:57+00:00",
+     "model": "deepseek-flash",
+     "input": 107,
+     "output": 51,
+     "hit": 0,
+     "ms": 551,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 1195,
+   "input_sha": "d381dae0f26257e8a74a71179562b5b004a6c6524a070d6a8351dac4c2960f33",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:58+00:00",
+     "model": "deepseek-flash",
+     "input": 108,
+     "output": 68,
+     "hit": 0,
+     "ms": 763,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 1196,
+   "input_sha": "bd0e4b5aadbf612c4840ed0fd64d4b140bec5720702a0c927f967b5814cb59c7",
+   "usage": [
+    {
+     "at": "2026-12-18T18:01:59+00:00",
+     "model": "deepseek-flash",
+     "input": 103,
+     "output": 106,
+     "hit": 0,
+     "ms": 971,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 1197,
+   "input_sha": "05081b333788e75e2efb78e925ac03ac655945b55a99f90ace76a684b8a97f26",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:00+00:00",
+     "model": "deepseek-flash",
+     "input": 104,
+     "output": 26,
+     "hit": 0,
+     "ms": 861,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 1198,
+   "input_sha": "818c91a03643ce942221f51c5c6774f5ee8f96ec3959fdd3d17acda3e2f1d4ea",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:01+00:00",
+     "model": "deepseek-flash",
+     "input": 122,
+     "output": 76,
+     "hit": 0,
+     "ms": 852,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 1200,
+   "input_sha": "0fdf4daa73b45e442eebb04fa1082ad6e5e55e46216eca76f14b84df6bc183d8",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:01+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 146,
+     "hit": 0,
+     "ms": 670,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 1201,
+   "input_sha": "1ff542efabc6dc861bd0547152d6285f16fd2ccae41810236b8f72aa1e65bed4",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:39+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 49,
+     "hit": 0,
+     "ms": 552,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 1218,
+   "input_sha": "d50ff622feed74f5aaa08b60215d38cd8d559dca51b8c8f35c149bab8886f634",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:02+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 34,
+     "hit": 0,
+     "ms": 461,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 1222,
+   "input_sha": "65edf9847dff32597629b5943297b562201cb3aff1a554f47b8b379578559f6b",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:03+00:00",
+     "model": "deepseek-flash",
+     "input": 112,
+     "output": 113,
+     "hit": 0,
+     "ms": 1501,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 1231,
+   "input_sha": "6da4ea5edb7359a4272cd505016489f0a6f5608cb356168e2b22ebf573cac58a",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:04+00:00",
+     "model": "deepseek-flash",
+     "input": 108,
+     "output": 53,
+     "hit": 0,
+     "ms": 673,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 1237,
+   "input_sha": "4bf3550a0140b63cd868f56bd53d097ddd9d904dff89b3fa88ae007ea9d389f0",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:04+00:00",
+     "model": "deepseek-flash",
+     "input": 103,
+     "output": 23,
+     "hit": 0,
+     "ms": 375,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 2377,
+   "input_sha": "96b5d2bcde17d6dd0c9e5633a7f3767d7fb749bd98a2f0f66cd57dd7c9b74a65",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:05+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 54,
+     "hit": 0,
+     "ms": 677,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 2378,
+   "input_sha": "480edcd2771f8567c07ce7d86cd51bdf9b18af843c2abcc12d7d9080f848be55",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:40+00:00",
+     "model": "deepseek-flash",
+     "input": 104,
+     "output": 49,
+     "hit": 0,
+     "ms": 501,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 2379,
+   "input_sha": "05487472ecac4cb2ed71975563a0688ce903a25328fc87bde991ebe884bb084d",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:06+00:00",
+     "model": "deepseek-flash",
+     "input": 112,
+     "output": 60,
+     "hit": 0,
+     "ms": 628,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 2382,
+   "input_sha": "5d1472222404e4ed7d93e3ff321c3e64b2daa961dde9fd9344d85230e258eb98",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:40+00:00",
+     "model": "deepseek-flash",
+     "input": 114,
+     "output": 50,
+     "hit": 0,
+     "ms": 505,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 2383,
+   "input_sha": "72fe9e1e49b70f01d3c818e96da2051775754246ac3f9dce357669ab7b95df81",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:06+00:00",
+     "model": "deepseek-flash",
+     "input": 104,
+     "output": 37,
+     "hit": 0,
+     "ms": 485,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true
+  },
+  {
+   "id": 2384,
+   "input_sha": "6a6a7dc6e9c49c61b5b3bfedf52fe2e4be533f31267666a2e20eb7d78adac156",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:07+00:00",
+     "model": "deepseek-flash",
+     "input": 111,
+     "output": 95,
+     "hit": 0,
+     "ms": 955,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 2385,
+   "input_sha": "fbf052c4a5c9b8b86a16f62d9ba566f1f8a817fcc1d48de299ed15f8a3e4edfa",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:08+00:00",
+     "model": "deepseek-flash",
+     "input": 118,
+     "output": 64,
+     "hit": 0,
+     "ms": 679,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 2386,
+   "input_sha": "49351540cfe747e2e42eea9013fa05f6cd6f5ba064384f0a1f12f8d0fb074129",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:41+00:00",
+     "model": "deepseek-flash",
+     "input": 116,
+     "output": 75,
+     "hit": 0,
+     "ms": 683,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false,
+   "reused": true
+  },
+  {
+   "id": 2387,
+   "input_sha": "9dc0bc2ef2f9c72906cdf2d425b2610ee6f01fc71e307ba97c9e4424a65d32ee",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:09+00:00",
+     "model": "deepseek-flash",
+     "input": 107,
+     "output": 60,
+     "hit": 0,
+     "ms": 750,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 2388,
+   "input_sha": "9c7e52005e72011047b85fd0a10b7adae2f7863a448df08a4b3ffda26838049a",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:09+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 32,
+     "hit": 0,
+     "ms": 454,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 2389,
+   "input_sha": "c7973a5c1f883eb776fab10f2f4cdf063f74aa6e0bd6378075324d063b6a986c",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:41+00:00",
+     "model": "deepseek-flash",
+     "input": 109,
+     "output": 34,
+     "hit": 0,
+     "ms": 368,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 2390,
+   "input_sha": "ff4eba24ea459bc89dc5efa087fc543fb0a2b3cb1581746f85853fd3ba6335a8",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:43+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 42,
+     "hit": 0,
+     "ms": 1791,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 2391,
+   "input_sha": "2c638f67a471577675acac1a251eae24973b8ad6eadd991a4f8bf06a52b61afd",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:10+00:00",
+     "model": "deepseek-flash",
+     "input": 114,
+     "output": 93,
+     "hit": 0,
+     "ms": 965,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 2393,
+   "input_sha": "e848b364f724e6cb899f6c7fada9b32272527f700ad156fdc8ad7d7ae3ec8cca",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:11+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 84,
+     "hit": 0,
+     "ms": 700,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 2394,
+   "input_sha": "4ae3715f46aaeb012a63400329b7488342fea5a1a2eeb84f5946417a44fa5149",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:44+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 41,
+     "hit": 0,
+     "ms": 477,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 2395,
+   "input_sha": "fecebbe5b8a20b20a8dfc782f84a1c86fafe7906b4ef0d327b1dad753fc98be0",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:11+00:00",
+     "model": "deepseek-flash",
+     "input": 107,
+     "output": 82,
+     "hit": 0,
+     "ms": 621,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 2398,
+   "input_sha": "3ff2c7f2bca1040e4e2263dc9e7d93577087e14162fdce3287d44ec44e7c812c",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:44+00:00",
+     "model": "deepseek-flash",
+     "input": 110,
+     "output": 55,
+     "hit": 0,
+     "ms": 556,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 2399,
+   "input_sha": "7e1d43d9c13e255ca288e967884575986806d6212ab815e5f24fa1a5c5cd1aed",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:44+00:00",
+     "model": "deepseek-flash",
+     "input": 105,
+     "output": 43,
+     "hit": 0,
+     "ms": 318,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 2400,
+   "input_sha": "bcc491ed8244c4eb8ddfc8fcc4501d17145ad21d24d952e454bfe3f3e3d47469",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:12+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 35,
+     "hit": 0,
+     "ms": 452,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 2401,
+   "input_sha": "db75b800341aa2d055f17f3201afe6bc5509933b57ef3e65c63111a42347f469",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:12+00:00",
+     "model": "deepseek-flash",
+     "input": 114,
+     "output": 121,
+     "hit": 0,
+     "ms": 687,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 2402,
+   "input_sha": "650c13540406aabdde2e1689074680b62253f59f88ee7334a68b6be2e6585edf",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:45+00:00",
+     "model": "deepseek-flash",
+     "input": 111,
+     "output": 38,
+     "hit": 0,
+     "ms": 541,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 2403,
+   "input_sha": "8f934637724e615acfb3735ec6eaba3b183ae6a181a9f88c6c1aab7cdf094a48",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:13+00:00",
+     "model": "deepseek-flash",
+     "input": 104,
+     "output": 50,
+     "hit": 0,
+     "ms": 404,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 2404,
+   "input_sha": "0bacb927ea11a67f1012257b09fef202e29098d0d378f62e7f69602a2f56e5ac",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:45+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 55,
+     "hit": 0,
+     "ms": 531,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 2405,
+   "input_sha": "07bbf75c740a1927e69e59abed751cf47bb386d71b4023f02f27a822cd3e475e",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:13+00:00",
+     "model": "deepseek-flash",
+     "input": 101,
+     "output": 54,
+     "hit": 0,
+     "ms": 571,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 2408,
+   "input_sha": "745d3a3a235ba9d82b7e44b1c2e69753e27eddea4feff0cbd5e954dd883ef045",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:14+00:00",
+     "model": "deepseek-flash",
+     "input": 127,
+     "output": 55,
+     "hit": 0,
+     "ms": 448,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 2409,
+   "input_sha": "614cb2df3702fefd70e81359e6e258c95dd580886af6b694f5c954feedb2de4d",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:15+00:00",
+     "model": "deepseek-flash",
+     "input": 115,
+     "output": 174,
+     "hit": 0,
+     "ms": 919,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 2410,
+   "input_sha": "c430b67555e4222b689f49310d5263c22a530528a3356deaa80447f563e3a028",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:46+00:00",
+     "model": "deepseek-flash",
+     "input": 112,
+     "output": 38,
+     "hit": 0,
+     "ms": 684,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 2411,
+   "input_sha": "cf3a4ac332da2ff13ab850469f1ae34a446d9d837caffee8e39c630aea11bab6",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:47+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 69,
+     "hit": 0,
+     "ms": 427,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 2413,
+   "input_sha": "30ae3f9c43ecdb94f9d5532f7f12dde9e64dc7e3c9e8b8f6f560539c72a3ed02",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:16+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 27,
+     "hit": 0,
+     "ms": 704,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 2414,
+   "input_sha": "744f486672d415ece5ea529208cefba5161db2522f4248fee31a0098643676e4",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:16+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 108,
+     "hit": 0,
+     "ms": 620,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 2415,
+   "input_sha": "75558b9578cb33d56b0a44f0d1ca928ad55c62a4bce33f20dec439634c4dd828",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:47+00:00",
+     "model": "deepseek-flash",
+     "input": 116,
+     "output": 135,
+     "hit": 0,
+     "ms": 851,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 2418,
+   "input_sha": "c3d7470aed5cd5a18863e1d6f49423ceb5c4d9ac0bdb10a4196cea467b73c9fd",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:17+00:00",
+     "model": "deepseek-flash",
+     "input": 135,
+     "output": 76,
+     "hit": 0,
+     "ms": 449,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 2419,
+   "input_sha": "97a45c0ede5afe10b41178d1eea50f12e1221d8054da5d91cc6e24692a33e765",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:17+00:00",
+     "model": "deepseek-flash",
+     "input": 107,
+     "output": 51,
+     "hit": 0,
+     "ms": 507,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 2421,
+   "input_sha": "18c23759bdbe67ed684e7321ac5485f0b6a23cac2b6ae82f6d7326d8d3b7a7de",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:18+00:00",
+     "model": "deepseek-flash",
+     "input": 112,
+     "output": 60,
+     "hit": 0,
+     "ms": 648,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true
+  },
+  {
+   "id": 2423,
+   "input_sha": "0288f141052585d22dd45ec236a929373aa142cd08d8bf37277a40d56e198118",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:18+00:00",
+     "model": "deepseek-flash",
+     "input": 119,
+     "output": 43,
+     "hit": 0,
+     "ms": 454,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 2424,
+   "input_sha": "0fffcf04700d577355f3d9bd5eaf63317d716ed4991fc5d5549c49f92e07dbd6",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:19+00:00",
+     "model": "deepseek-flash",
+     "input": 116,
+     "output": 49,
+     "hit": 0,
+     "ms": 402,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 2425,
+   "input_sha": "c2390f0d2d4c19cfa5ab07c5dc919deaf0ed1dbde517929da4b890c1eadd8dc6",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:19+00:00",
+     "model": "deepseek-flash",
+     "input": 110,
+     "output": 48,
+     "hit": 0,
+     "ms": 513,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 2426,
+   "input_sha": "7c1e6effa3833f4954883e1a5acc10ebc486a55b94f32503b9b0958e3f047578",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:20+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 132,
+     "hit": 0,
+     "ms": 796,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 2429,
+   "input_sha": "ebbec0546416c8ca8f15d75eee401aab0eae0c5131577742d1e090e4b1206cf6",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:48+00:00",
+     "model": "deepseek-flash",
+     "input": 104,
+     "output": 128,
+     "hit": 0,
+     "ms": 781,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 2430,
+   "input_sha": "788592446acada93048a65755b3137be4438bc1ec889c2300a42e508b20ad1a1",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:49+00:00",
+     "model": "deepseek-flash",
+     "input": 108,
+     "output": 36,
+     "hit": 0,
+     "ms": 407,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 2431,
+   "input_sha": "6d9e9bcb5305e85629b0d89a9ed338e20cf0bbf3cb8c32174cfba0215a009f72",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:49+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 37,
+     "hit": 0,
+     "ms": 413,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false,
+   "reused": true
+  },
+  {
+   "id": 2433,
+   "input_sha": "6e295d23839c8e6f0afe981793bf29c41ca7120bd03d80f1816dafc959e14503",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:21+00:00",
+     "model": "deepseek-flash",
+     "input": 119,
+     "output": 59,
+     "hit": 0,
+     "ms": 729,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 2435,
+   "input_sha": "a7682de2c3185a48b521111065f5ada4a60e78edc5767715a2ba745be9a92011",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:22+00:00",
+     "model": "deepseek-flash",
+     "input": 117,
+     "output": 96,
+     "hit": 0,
+     "ms": 1022,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 2436,
+   "input_sha": "6b0f725e8e2c65ae40898dc3a15e38d2308b42713d03f6243e02c16477cd24c8",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:22+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 34,
+     "hit": 0,
+     "ms": 567,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 2438,
+   "input_sha": "8f631e4f6f89f0ae18154560b32bcfb550697208b389852ea7dcaefd056bcc1c",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:23+00:00",
+     "model": "deepseek-flash",
+     "input": 120,
+     "output": 37,
+     "hit": 0,
+     "ms": 939,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 2439,
+   "input_sha": "68077b7e203eee271ef2ec6504df7a2d50c973f5edf2f3e8ea4e5d59a97ea691",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:50+00:00",
+     "model": "deepseek-flash",
+     "input": 101,
+     "output": 95,
+     "hit": 0,
+     "ms": 793,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 2442,
+   "input_sha": "5dd440356f7680581854898e936e2b42c31a3d82087da556f68ceb499bfa7425",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:24+00:00",
+     "model": "deepseek-flash",
+     "input": 111,
+     "output": 74,
+     "hit": 0,
+     "ms": 607,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 2443,
+   "input_sha": "bd001054abfd5a6c3993904a2bcc268015dbbf3cae8eb3738e1fea48aab3be10",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:24+00:00",
+     "model": "deepseek-flash",
+     "input": 108,
+     "output": 58,
+     "hit": 0,
+     "ms": 432,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 2452,
+   "input_sha": "0a5b2b25a7ebab9f4890a3c226c979bea538348bb8655b7c9c4cd33ac928af42",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:25+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 53,
+     "hit": 0,
+     "ms": 364,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 2453,
+   "input_sha": "c44be3dbe7b646d71a32aca858c33fcdcdc80786f2b9ea5626259a4f488860a1",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:25+00:00",
+     "model": "deepseek-flash",
+     "input": 108,
+     "output": 47,
+     "hit": 0,
+     "ms": 531,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 2457,
+   "input_sha": "ef80bfda2cbbb8eda197a76f425584f172a5b8e0c8e1acb1dc3bf50a99df7530",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:51+00:00",
+     "model": "deepseek-flash",
+     "input": 180,
+     "output": 28,
+     "hit": 0,
+     "ms": 1446,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 2459,
+   "input_sha": "07c99bab48265e9163cd50a62f5df4f334447271bf97e5fa16136cdd379bf630",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:26+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 155,
+     "hit": 0,
+     "ms": 778,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 2461,
+   "input_sha": "2a68dbc9c63764104e7f38c14483f194381c54ff8b57bc95c6e1bca08d1e9177",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:27+00:00",
+     "model": "deepseek-flash",
+     "input": 112,
+     "output": 76,
+     "hit": 0,
+     "ms": 635,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 2462,
+   "input_sha": "ba47678cf76530e8e4454c9b3c4179064e870699ab5300a2a688dbbe6378e1fa",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:28+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 116,
+     "hit": 0,
+     "ms": 1066,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": true
+  },
+  {
+   "id": 2463,
+   "input_sha": "ff770e4030f62a49c55d43ac18a2e42be5a7f883390d34b39b62bd381e78d887",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:29+00:00",
+     "model": "deepseek-flash",
+     "input": 104,
+     "output": 60,
+     "hit": 0,
+     "ms": 863,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 2464,
+   "input_sha": "9279b58c6d2ee136f8273f91acfabf78739c311502535faff47b5c3de4d53c57",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:29+00:00",
+     "model": "deepseek-flash",
+     "input": 123,
+     "output": 81,
+     "hit": 0,
+     "ms": 825,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 2465,
+   "input_sha": "97986f69d49841748917fa2602fc21a7c9e896aa4fc41d7f1e6d36585602ebb2",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:30+00:00",
+     "model": "deepseek-flash",
+     "input": 103,
+     "output": 54,
+     "hit": 0,
+     "ms": 458,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  },
+  {
+   "id": 2466,
+   "input_sha": "c7b170ff7139fbeff0cb1664e7f6d66ed2e90f02a0c855552ae1ec46595df8b2",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:30+00:00",
+     "model": "deepseek-flash",
+     "input": 106,
+     "output": 38,
+     "hit": 0,
+     "ms": 427,
+     "finish": "stop"
+    }
+   ],
+   "label": "bug",
+   "selected": false
+  },
+  {
+   "id": 2467,
+   "input_sha": "cd84b09d9b86c0e5cd837556f83c6221d40f302bce8b329f6813ad04b9a2f006",
+   "usage": [
+    {
+     "at": "2026-12-18T17:42:52+00:00",
+     "model": "deepseek-flash",
+     "input": 122,
+     "output": 72,
+     "hit": 0,
+     "ms": 650,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": true,
+   "reused": true
+  },
+  {
+   "id": 2472,
+   "input_sha": "8d69a071d8feb8b4b9b64174f4a23e7552f1e3b44d2e3b9f7f7b17cbd618d09c",
+   "usage": [
+    {
+     "at": "2026-12-18T18:02:31+00:00",
+     "model": "deepseek-flash",
+     "input": 102,
+     "output": 129,
+     "hit": 0,
+     "ms": 865,
+     "finish": "stop"
+    }
+   ],
+   "label": "enhancement",
+   "selected": false
+  }
+ ],
+ "groups": {
+  "delayed": {
+   "total": 233,
+   "selected": 68,
+   "before": 42,
+   "after": 60,
+   "corrected": 25,
+   "regressed": 7,
+   "failures": 0,
+   "base": 176,
+   "combined": 194,
+   "all_correct": 206,
+   "all_failures": 0,
+   "all_peak_cny": 0.176766,
+   "all_input": 25079,
+   "all_output": 15826,
+   "peak_cny": 0.052458,
+   "median_ms": 660.0
+  },
+  "future": {
+   "total": 60,
+   "selected": 20,
+   "before": 10,
+   "after": 19,
+   "corrected": 10,
+   "regressed": 1,
+   "failures": 0,
+   "base": 44,
+   "combined": 53,
+   "all_correct": 57,
+   "all_failures": 0,
+   "all_peak_cny": 0.04553,
+   "all_input": 6641,
+   "all_output": 4031,
+   "peak_cny": 0.014234,
+   "median_ms": 548.5
+  }
+ },
+ "comparison": {
+  "delayed": {
+   "policies": [
+    {
+     "threshold": 2,
+     "calls": 0,
+     "hits": 176,
+     "fixed": 0,
+     "regressed": 0,
+     "uniform_expected": 176.0,
+     "peak_cny": 0.0
+    },
+    {
+     "threshold": 3,
+     "calls": 68,
+     "hits": 194,
+     "fixed": 25,
+     "regressed": 7,
+     "uniform_expected": 184.8,
+     "peak_cny": 0.052458
+    },
+    {
+     "threshold": 4,
+     "calls": 157,
+     "hits": 204,
+     "fixed": 43,
+     "regressed": 15,
+     "uniform_expected": 196.2,
+     "peak_cny": 0.122454
+    },
+    {
+     "threshold": 5,
+     "calls": 233,
+     "hits": 206,
+     "fixed": 47,
+     "regressed": 17,
+     "uniform_expected": 206.0,
+     "peak_cny": 0.176766
+    }
+   ],
+   "cases": [
+    {
+     "id": 180,
+     "title": "代码块渲染bug",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 182,
+     "title": "模型设置弹窗无法滑动，在某些小屏设备无法更改功能选项",
+     "votes": 4,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 184,
+     "title": "需要支持Reasoning summary可关闭",
+     "votes": 4,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 185,
+     "title": "关于模型选择的一些小建议",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 191,
+     "title": "图片选择器增加调用文件选择器选项",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 193,
+     "title": "建议增加收藏llm上下拖移",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 195,
+     "title": "建议可以上传json格式的文件",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 196,
+     "title": "不能保存搜索或者提供商对应的设置",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 207,
+     "title": "gemini2.5pro的推理预算/思维链希望可以默认为-1",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 217,
+     "title": "请求对话框新增功能（回顶）",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 219,
+     "title": "Various English strings are missing",
+     "votes": 3,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 220,
+     "title": "Dropdown menu is too narrow in Assistant Preset Messages settings",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 222,
+     "title": "快速上滑助手列表时抽搐",
+     "votes": 3,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 223,
+     "title": "支持聊天记录收藏",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 226,
+     "title": "可以加入安卓的分享菜单的功能吗",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 228,
+     "title": "提供商图标自定义和图标图片支持图片链接",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 234,
+     "title": "自动语音播放",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 238,
+     "title": "能够切换上传图片的编码方式",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 239,
+     "title": "通知栏功能",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 242,
+     "title": "不知道为什么导出的md文件删不了",
+     "votes": 4,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 243,
+     "title": "searxng添加自定义url参数",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 245,
+     "title": "关于助手系统提示词编辑的建议",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 250,
+     "title": "模型添加UI建议重改一下,并且收回UI没动画",
+     "votes": 4,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 252,
+     "title": "点击建议的问答自动回滚到底部的功能会失效。",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 254,
+     "title": "当聊天记录较长超过一定长度时导出聊天记录图片不完整",
+     "votes": 4,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 255,
+     "title": "suggestion: Add English strings for Username dialog",
+     "votes": 3,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 260,
+     "title": "上一条信息的定位问题",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 265,
+     "title": "TTS does not work when using high quality engines like AZURE",
+     "votes": 3,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 272,
+     "title": "搜索服务添加两个同样的提供商导致闪退",
+     "votes": 4,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 278,
+     "title": "希望在流式输出内容时，增加打字震动效果",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 279,
+     "title": "旋转屏幕方向会导致输入框内内容被清空",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 287,
+     "title": "折叠屏用户希望添加侧边收回功能",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 292,
+     "title": "横屏自动删除对话框所有内容",
+     "votes": 3,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 294,
+     "title": "新增思考预算档位",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 295,
+     "title": "tavily搜索异常",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 296,
+     "title": "输入框扩大全屏时不会避让输入法 导致光标处不可见",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 298,
+     "title": "建议增加app shortcuts 功能",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 299,
+     "title": "一个新功能建议",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 300,
+     "title": "markdown粗体显示字体过细，不易与正常字体区分",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 301,
+     "title": "自建 SearXNG 的 [已隐藏] 支持",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 308,
+     "title": "Streamable MCP oAuth",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 311,
+     "title": "关于 TTS 的错误",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 313,
+     "title": "中断tts语音时会报错",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 314,
+     "title": "在 聊天界面-搜索设置 中加入模型自带搜索功能开关",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 316,
+     "title": "调用翻译专用模型出错",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 319,
+     "title": "关于助手聊天背景的优化建议",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 323,
+     "title": "[Request] Add Brave Search Option",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 326,
+     "title": "Unstable TTS",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 327,
+     "title": "关于 MARKDOWN ”＞“ 引用 渲染的问题",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 333,
+     "title": "切换助手时自动开启新对话",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 337,
+     "title": "LaTeX渲染行间距过小",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 338,
+     "title": "Configurable maxSteps limit for sequential tool calls",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 351,
+     "title": "add github model",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 353,
+     "title": "切换话题后默认从第一条对话显示",
+     "votes": 4,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 356,
+     "title": "在提示词中增加定位",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 357,
+     "title": "为除gemini外提供商支持密钥轮巡",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 359,
+     "title": "思考链未输出完时若截断，该回答的相关功能按钮消失，无法操作",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 361,
+     "title": "enhance 添加图片简易编辑功能",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 362,
+     "title": "文本框包含代码时只会显示文本部分",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 378,
+     "title": "为模型参数添加开启/关闭选项",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 379,
+     "title": "可自定义提供商图片",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 384,
+     "title": "Share menu broken",
+     "votes": 3,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 385,
+     "title": "LeTex行内公式显示不完整、无法滑动查看",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 390,
+     "title": "关于“聊天建议”功能的优化建议",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 396,
+     "title": "长截图失败",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 397,
+     "title": "使用tts背景音乐播放异常",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 398,
+     "title": "打开左侧栏时自动隐藏输入法",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 401,
+     "title": "在mcp中请求头未被应用",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 405,
+     "title": "TTS repeats twice",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 406,
+     "title": "splash screen issue ◻️◻️",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 410,
+     "title": "代码块内容保存/导出到本地文件",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 414,
+     "title": "Google Gemini API 系统提示词传递问题",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 430,
+     "title": "关于没有可折叠区块可以显示",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 432,
+     "title": "文生图界面的文字输入框ui问题",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 434,
+     "title": "代码块不能正常显示以反斜杠开头的字符",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 441,
+     "title": "增加minimax作为tts供应商",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 443,
+     "title": "Translation: Pin message/item",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 456,
+     "title": "User input is HTML-encoded",
+     "votes": 3,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 465,
+     "title": "Gemini tts 或者是 openai tts 播放时会漏掉一部分内容",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 466,
+     "title": "裁剪图片时希望支持任意比例",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 471,
+     "title": "增加默认测试模型",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 478,
+     "title": "开启网络搜索后偶发模型图标和名称消失",
+     "votes": 4,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 490,
+     "title": "Concurrent request completion in background chat threads",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 492,
+     "title": "快捷消息优化体验",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 502,
+     "title": "希望能够增加一个搜索输出内容的功能",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 503,
+     "title": "侧栏设置按钮重复",
+     "votes": 4,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 504,
+     "title": "对于助手标签的改进建议",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 507,
+     "title": "LaTeX无法正确渲染",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 509,
+     "title": "希望能实现交互式按键的渲染",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 511,
+     "title": "请问有计划出一个mac的客户端么？",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 514,
+     "title": "在翻译卡里面，增加西班牙语",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 516,
+     "title": "Markdown渲染请求",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 517,
+     "title": "退出预览会自动跳到底部",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 518,
+     "title": "更新1.6.5后进入片刻后卡顿",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 520,
+     "title": "在魔搭上的sse mcp无法在rikkahub上成功添加",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 523,
+     "title": "希望能有知识库功能",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 528,
+     "title": "上传pdf后发送，会出现报错",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 538,
+     "title": "支持上传yaml格式的文件",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 539,
+     "title": "Gemini 新增加的 -latest 模型的【模型内置搜索】无法正常使用",
+     "votes": 5,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 544,
+     "title": "希望添加自动同步历史和记录功能",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 547,
+     "title": "修复 claude的提供商的导入问题。",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 548,
+     "title": "在采用二维码扫描方式将 Gemini 服务接入配置管理体系时，观测到用户显式声明的自定义基础统一资源定位符参数在持久化阶段被系统级回写策略覆写，强制收敛至官方预设的缺省终端。该现象符合基础设施即代码语义下\"配置漂移\"的高阶定义：即运行态配置项在声明周期内发生非预期的、不可逆的收敛性突变，其根因为配置",
+     "votes": 4,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 551,
+     "title": "当数学公式长度未远超出屏幕宽度时，可能导致该句显示不全",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 552,
+     "title": "通过通知进入聊天，消息会消失",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 559,
+     "title": "有关Mrakdown渲染的建议",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 561,
+     "title": "webdav挂载openlist可以正常备份但无法通过备份文件恢复备份",
+     "votes": 4,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 564,
+     "title": "希望增加全局关键词搜索历史聊天记录",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 568,
+     "title": "当提供商是google时，查询模型，返回的模型列表不全，可加上查询字符串pageSize=100解决这个问题",
+     "votes": 3,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 569,
+     "title": "html块添加折叠",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 574,
+     "title": "增加AI对话导出为Word功能",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 579,
+     "title": "希望搜索服务能添加“博查”",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 580,
+     "title": "闹鬼式的 “时空穿越” bug ，APP 保存按钮无效",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 593,
+     "title": "代码文件保存时后缀文件与代码块实际格式不符",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 598,
+     "title": "反馈一个系统提示词输入框的小 Bug",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 604,
+     "title": "删除消息删不了很诡异的bug（有视频）",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 609,
+     "title": "希望有重置厂商api的url的功能",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 610,
+     "title": "选择翻译语言界面上滑会触发屏幕快速上下乱跳",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 616,
+     "title": "删除对话中含图片的消息或是删除对话后，存储的图片并未被删除",
+     "votes": 3,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 618,
+     "title": "WebDAV 恢复功能 Bug，始终导致 401 Unauthorized",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 634,
+     "title": "能否延长 TTS 的 timeout 限制",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 638,
+     "title": "请求添加所有模型的快捷键",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 639,
+     "title": "图片生成后消失并出现错误提示的 Bug",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 654,
+     "title": "Gemini 3 Pro调用记忆工具异常",
+     "votes": 3,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 655,
+     "title": "Gemini 3 Pro 连续生图导致 OOM 闪退，编辑标题/创建分支均崩溃，且会话损坏无法进入",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 660,
+     "title": "支持deepseek v3.2的在思考时调用工具",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 661,
+     "title": "模型思考输出大量文本时造成一定性能问题",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 670,
+     "title": "希望优化模型搜索筛选添加逻 辑",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 671,
+     "title": "一键添加全部模型会导致全部模型模态都变成文本输入输出",
+     "votes": 4,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 677,
+     "title": "助手预设消息过长导致切换助手卡顿",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 681,
+     "title": "助手与用户头像偏移",
+     "votes": 5,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 685,
+     "title": "希望能添加对PPT的读取支持",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 686,
+     "title": "未针对部分Thinking模型做特判",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 687,
+     "title": "nano banana pro 生图后崩溃，疑似崩溃原因",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 697,
+     "title": "无法正确启用 ChatGPT 的更高思维深度",
+     "votes": 3,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 704,
+     "title": "调试模式相关建议",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 705,
+     "title": "sse的mcp服务无法使用",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 707,
+     "title": "关于更新提示霸占侧栏空间的问题",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 708,
+     "title": "The error message snackbar should automatically close after a while",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 712,
+     "title": "聊天记录删了还存在",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 713,
+     "title": "火山 Response 不支持 summary 字段",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 714,
+     "title": "Top P and Temperature sliders are not working.",
+     "votes": 4,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 726,
+     "title": "Gemini 模型记忆功能报错：Name cannot be empty 导致无回复",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 728,
+     "title": "本地工具调用错误",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 729,
+     "title": "建议增加长文本粘贴为文件的功能",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 730,
+     "title": "SSE MCP 连接在首次调用成功后无法复用，第二次调用必定失败",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 736,
+     "title": "经常出现内存溢出报错",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 739,
+     "title": "1.7.8版本中似乎将 JPG 格式的图片，错误的标记为了 \"mime_type\": \"image/png\"导致格式要求严格的服务端无法准确读取图片",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 744,
+     "title": "搜索助手后在搜索结果里点击删除会导致app闪退(有视频)",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 746,
+     "title": "Add the ability to disable auto-scrolling",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 747,
+     "title": "聊天删除后列表中未立刻消失",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 751,
+     "title": "点击模型选择器闪退",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 753,
+     "title": "请求添加自动备份功能",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 754,
+     "title": "[MCP] 建议增加或支持自定义 MCP 工具调用的超时时间",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 755,
+     "title": "能否关闭重新生成的的确认窗口？",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 756,
+     "title": "导出包含复杂 Mermaid 图表的对话为长图时闪退",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 757,
+     "title": "请求增加跨对话、跨助手的本地内容关键词全局搜索",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 759,
+     "title": "滑动删除历史对话后，点击撤销无效。",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 763,
+     "title": "依旧预填充，求求你了😢",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 769,
+     "title": "加一个回车发送的功能吧，太需要了😭",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 770,
+     "title": "更新到最新版後，軟件閃退",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 787,
+     "title": "请求删除记忆添加二次确定弹窗",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 788,
+     "title": "Webdev 备份时内存溢出闪退",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 791,
+     "title": "Perplexity search provider just pulled a fast one (limited default max tokens)",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 802,
+     "title": "Problem when display the dollar sign ($)",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 804,
+     "title": "问题：浏览网络搜索的页面后退出会直接返回聊天界面",
+     "votes": 3,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 813,
+     "title": "提示词注入",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 814,
+     "title": "聊天记录存储可清理",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 821,
+     "title": "使用Exa API搜索时搜索结果页面无法正常显示",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 822,
+     "title": "无法使用Gemini格式调用antigravitytool的模型",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 823,
+     "title": "ModelScope等调用intern模型会失败",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 826,
+     "title": "定时任务功能",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 831,
+     "title": "部分特性开关有问题，动画不流畅，会出现卡顿",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 852,
+     "title": "助手的头像（表情）显示不全",
+     "votes": 3,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 853,
+     "title": "切换消息时卡顿",
+     "votes": 3,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 854,
+     "title": "OpenRouter 部分模型思考过程不显示且出现重复空白思考框",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 863,
+     "title": "手机竖屏拍摄的照片上传给模型时的方向错误",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 867,
+     "title": "会话内容丢失",
+     "votes": 3,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 873,
+     "title": "Web端Bug：无法直接发送",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 874,
+     "title": "增加编辑mcp文件，可以批量添加mco",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 875,
+     "title": "OpenAI tools 两跳流程中，客户端仅显示第一跳占位文本，吞掉第二跳最终回复（Android 2.0.2）",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 877,
+     "title": "claude 手動cache緩存",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 878,
+     "title": "增强模型供应商配置功能以允许通过配置满足部分供应商对API请求的要求",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 882,
+     "title": "压缩上下文可能导致后续对话报错，清空上下文在部分场景不生效",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 891,
+     "title": "Incompatibility with Mistral's reasoning model \"Magistral\"",
+     "votes": 5,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 893,
+     "title": "搜索就报错",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 895,
+     "title": "用户侧显示的代码块顶栏颜色难以与背景区分",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 896,
+     "title": "思考按钮高亮不明显",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 899,
+     "title": "添加对Gemini 3.1 Flash Image的支持",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 909,
+     "title": "思考强度图标显示不合理",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 912,
+     "title": "工具evaljavascript 使用报错",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 920,
+     "title": "分享为Markdown或图片的问题",
+     "votes": 3,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 922,
+     "title": "联网搜索图标消失",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 926,
+     "title": "移动对话后编辑标题导致对话回到原来的助手",
+     "votes": 4,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 936,
+     "title": "硅基流动的kimi-k2.5关闭思考模式下依然会开启思考",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 937,
+     "title": "统计数据中的时间图标异常",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 939,
+     "title": "自动标题生成失败unknow error",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 954,
+     "title": "选择文件上传时的问题",
+     "votes": 4,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 970,
+     "title": "助手头像和名字的显示仍然依赖模型是否存在",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 976,
+     "title": "翻译模型应该默认关闭思考功能",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 979,
+     "title": "Add: Vercel AI gateway - provider",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 980,
+     "title": "new tts provider",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 994,
+     "title": "某站点的API链接测试报错，放到其他软件不会。",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 997,
+     "title": "增加音量键上下翻页功能",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 1008,
+     "title": "无法读取.docx类型文件",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 1020,
+     "title": "请问 Tavily 等搜索服务，是否支持多个 key？",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 1028,
+     "title": "输入框模糊效果对图片背景没有生效",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 1036,
+     "title": "请求更换jina搜索域名",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 1047,
+     "title": "vertex是支持api调用的，希望增加这个功能，旧的调用方式太麻烦了，而且好像还不能拉取模型？",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 1071,
+     "title": "搜索服务Grok能否增加自定义url和提示词",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 1089,
+     "title": "Agent调用相关",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 1090,
+     "title": "适配anthropic渠道的新思考预算和API参数",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 1096,
+     "title": "思考深度切换滑块的手感有些奇怪",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 1105,
+     "title": "markdown图片不遵循cache-control",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 1111,
+     "title": "建议在可上传文件的类型中：加入epub文件这一类型",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 1114,
+     "title": "markdown未渲染",
+     "votes": 3,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 1123,
+     "title": "MCP support for OAuth 2.1 with PKCE.",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 1147,
+     "title": "Temperature slider and Top-P are broken.",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 1154,
+     "title": "MCP Tool 调用后 GenerationHandler.generateText 崩溃",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 1156,
+     "title": "搜索工具里增加 tinyfish 搜索",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 1161,
+     "title": "支持自定義 Prompt Cache TTL（5分鐘 / 1小時切換）",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 1168,
+     "title": "Markdown内联样式渲染失效",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 1184,
+     "title": "回答渲染异常",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 1187,
+     "title": "扩展管理面板增加编辑/跳转功能",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 1195,
+     "title": "超高思考强度能够选择发送xhigh还是max",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 1196,
+     "title": "内联代码样式不一致",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 1197,
+     "title": "关于AI翻译功能增强建议",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 1198,
+     "title": "Responses API: 生图后续对话因 store=false 导致 image_generation_call 引用 404 崩溃",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 1200,
+     "title": "语音消息回放",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 1201,
+     "title": "语音情绪跟随内容",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 1218,
+     "title": "希望能支持智谱的文生图模型",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 1222,
+     "title": "字体调整至偏小时mark down渲染出现行间距过小问题",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 1231,
+     "title": "使用md渲染的对话内容存在字体不一致现象",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 1237,
+     "title": "希望增加Skill文件导入",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    }
+   ]
+  },
+  "future": {
+   "policies": [
+    {
+     "threshold": 2,
+     "calls": 0,
+     "hits": 44,
+     "fixed": 0,
+     "regressed": 0,
+     "uniform_expected": 44.0,
+     "peak_cny": 0.0
+    },
+    {
+     "threshold": 3,
+     "calls": 20,
+     "hits": 53,
+     "fixed": 10,
+     "regressed": 1,
+     "uniform_expected": 48.3,
+     "peak_cny": 0.014234
+    },
+    {
+     "threshold": 4,
+     "calls": 42,
+     "hits": 57,
+     "fixed": 14,
+     "regressed": 1,
+     "uniform_expected": 53.1,
+     "peak_cny": 0.032818
+    },
+    {
+     "threshold": 5,
+     "calls": 60,
+     "hits": 57,
+     "fixed": 14,
+     "regressed": 1,
+     "uniform_expected": 57.0,
+     "peak_cny": 0.04553
+    }
+   ],
+   "cases": [
+    {
+     "id": 2377,
+     "title": "bug: RikkaHub crashes after prolonged Phone Use",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 2378,
+     "title": "feat: split conversations by Telegram forum topic",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 2379,
+     "title": "bug: 做梦完毕后删除掉记忆md文档无法再次通过做梦的方式生成记忆",
+     "votes": 4,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 2382,
+     "title": "feat: Support self-hosted OpenAI Realtime ASR backends without server-side VAD",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 2383,
+     "title": "feat: 消息队列直接插话功能",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 2384,
+     "title": "bug: 在使用deeepseek-flesh中，总是缓存未命中",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 2385,
+     "title": "feat: 搜索服务支持 Kimi 新版联网搜索 Pro 与网页抓取（Search Pro / Fetch）",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 2386,
+     "title": "feat: 对话结束后自动归纳支持复用 Prompt Cache，并与定期整理（做梦）拆分模型配置",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 2387,
+     "title": "希望增加压缩上下文后删除旧消息的模式",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 2388,
+     "title": "feat: 对话分组功能的增强",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 2389,
+     "title": "feat: configurable response_format for the OpenAI TTS provider",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 2390,
+     "title": "bug: 思考开关在会话中随机失效",
+     "votes": 3,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 2391,
+     "title": "bug: 历史图片不经压缩反复回传，超大图导致长会话彻底不可用",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 2393,
+     "title": "feat: 草稿保留功能",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 2394,
+     "title": "feat: Let assistants read their past conversations by ID",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 2395,
+     "title": "bug: 删除聊天模型后错误出现快速入门界面",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 2398,
+     "title": "feat: feat: Scheduled AI Tasks (Similar to ChatGPT Tasks)",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 2399,
+     "title": "feat: 支持更安全的WebDAV备份",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 2400,
+     "title": "feat: add Thai (th) language support",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 2401,
+     "title": "bug: 关闭‘在消息显示日期和时间’后，缓存一直2.0k",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 2402,
+     "title": "feat: 希望增加 HTML / SVG 代码块自动预览的设置开关",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 2403,
+     "title": "feat: 更严格的工作区安全选项",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 2404,
+     "title": "bug: 聊天页面滚动过度",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 2405,
+     "title": "bug: 自动滚动失效",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 2408,
+     "title": "[Bug] 使用硅基流动通道时，思考框不显示推理内容，正文被错误渲染进思考框错误(DeepSeek-V4-Pro)",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 2409,
+     "title": "[Bug] 使用硅基流动通道时，思考框不显示推理内容，而是输出回答",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 2410,
+     "title": "[Feature] phone_use 增加 intent 动作，支持直接调用公开 Intent",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 2411,
+     "title": "feat: forward MCP server instructions to the model",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 2413,
+     "title": "bug: 文档跳转bug",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 2414,
+     "title": "bug:界面重叠污染。",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 2415,
+     "title": "bug: release 构建中 ResponseAPI 流式回调无条件输出完整响应体到 logcat",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 2418,
+     "title": "bug: 打开某个超长会话必崩：message_node.messages 反序列化失败（Unexpected JSON token ... at $[0].parts[69].output[0].text）",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 2419,
+     "title": "支持在自定义主题中直接指定气泡颜色",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 2421,
+     "title": "bug: Inkling-2-Mini 被匹配成蚂蚁百灵图标",
+     "votes": 3,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 2423,
+     "title": "bug: Translator outputs wrong result for Italian target language (locale code \"it\" used as prompt placeholder)",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 2424,
+     "title": "feat: 新增单条拆分气泡的引用回复能力，模型可识别被引用的具体内容",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 2425,
+     "title": "bug: Google Gemini 原生服务商接口获取模型列表失败",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 2426,
+     "title": "bug: 提示词导入问题",
+     "votes": 4,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 2429,
+     "title": "bug: ChatGPT账号登录模型",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 2430,
+     "title": "feat: Add default balance query preset for Xiaomi MiMo",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 2431,
+     "title": "bug: LaTex rendering setting not applying to web server",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 2433,
+     "title": "feat: web端会话文件夹添加鼠标滚轮滑动功能+web端同步回复时我的消息置顶功能",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 2435,
+     "title": "bug: 有站点使用时会提示Unsupported parameter: 'temperature' is not supported with this model.",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 2436,
+     "title": "bug: Custom JS editor freezes with large scripts",
+     "votes": 4,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "bug"
+    },
+    {
+     "id": 2438,
+     "title": "feat: 建议增加历史存量对话的批量数据迁移能力，避免数据结构升级后旧数据长期处于未更新状态",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 2439,
+     "title": "bug: 界面过渡问题",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 2442,
+     "title": "feat: 将聊天界面的用量窗口调整为距离屏幕边缘 32dp",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 2443,
+     "title": "feat: 创建分支时可设置为只携带最后一次压缩之后的对话",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 2452,
+     "title": "bug: Codex模型更新",
+     "votes": 5,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 2453,
+     "title": "bug: 超时恢复/退出软件后思考被重置",
+     "votes": 5,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 2457,
+     "title": "feat: 希望可以为模型增加「按时间段自动启用/禁用」的功能。 具体需求：可以自定义一个时间表，在指定的时间段内让某个模型不可用（或自动切换到其他模型）。 例如： • 周一至周五 08:00–12:00：DeepSeek 不可用 • 周一至周五 13:00–18:00：DeepSeek 不可用 •",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    },
+    {
+     "id": 2459,
+     "title": "bug: 小米8安卓10不显示悬浮窗",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 2461,
+     "title": "bug: ds的api，更新1214后，有思维练的丢失",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 2462,
+     "title": "bug: DeepSeek模型问题",
+     "votes": 3,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 2463,
+     "title": "feat: 助手记忆支持导出与导入",
+     "votes": 5,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 2464,
+     "title": "bug: Gemini 内置搜索与 MCP 并行调用时，回传历史会重排 parts 或拆分模型消息",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 2465,
+     "title": "bug: 夸克网盘skill",
+     "votes": 4,
+     "expected": "bug",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 2466,
+     "title": "bug: 小米8安卓10悬浮窗不显示",
+     "votes": 4,
+     "expected": "bug",
+     "local": "bug",
+     "model": "bug"
+    },
+    {
+     "id": 2467,
+     "title": "feat: RikkaHub 3.4.0 内嵌预览改进提案（附源码补丁和试用版）",
+     "votes": 3,
+     "expected": "enhancement",
+     "local": "enhancement",
+     "model": "enhancement"
+    },
+    {
+     "id": 2472,
+     "title": "feat: 配色与渲染相关",
+     "votes": 4,
+     "expected": "enhancement",
+     "local": "bug",
+     "model": "enhancement"
+    }
+   ]
+  }
+ }
+}
